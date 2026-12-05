@@ -162,7 +162,7 @@
     let preco;
     if (item.esgotado) preco = '<span class="esg">Esgotado</span>';
     else if (item.semCotacao) preco = '<span class="esg">Sem cotação</span>';
-    else preco = `${item.palpite ? '<span class="palp">palpite</span> ' : ""}${escapar(precoTexto(item))}`;
+    else preco = escapar(precoTexto(item));
     const peso = item.peso_kg !== null && item.peso_kg !== undefined ? `<small>${formatoPeso.format(item.peso_kg)} kg</small>` : "";
     return `<div class="linha" role="option" id="linha-${item.id}" data-id="${item.id}" aria-selected="${item.id === estado.selecionado}">
       <div class="linha-nome">${destacar(item.nome, termos)}</div>
@@ -228,9 +228,7 @@
       `<span class="tag forte">${escapar(item.categoria)}</span>`,
       ...(item.tags || []).map((t) => `<span class="tag">${escapar(t)}</span>`),
       estado.reino ? `<span class="tag reino">${escapar(estado.reino.nome)}</span>` : "",
-      item.palpite ? '<span class="tag palpite" title="Preço estimado, ainda não confirmado">preço palpite</span>' : "",
       item.esgotado ? '<span class="tag esgotado">esgotado</span>' : "",
-      item.duvida ? '<span class="tag palpite">a confirmar</span>' : "",
     ].join("");
 
     let valorPreco;
@@ -241,19 +239,15 @@
     }
     const caixas = [
       ["Preço", valorPreco],
-      item.precoGeral !== null && item.precoGeral !== item.preco ? ["Preço geral", `<span class="riscado">T$ ${formatoPreco.format(item.precoGeral)}</span><small>fora de ${escapar(estado.reino?.nome || "")}</small>`] : null,
       ["Peso", item.peso_kg !== null && item.peso_kg !== undefined ? `${formatoPeso.format(item.peso_kg)} kg` : "—"],
       item.fonte ? ["Fonte", escapar(item.fonte)] : null,
     ].filter(Boolean).map(([r, v]) => `<div class="caixa"><div class="r">${r}</div><div class="v">${v}</div></div>`).join("");
 
     const paragrafos = (t) => t.split(/\n+/).map((p) => `<p>${destacar(p, termos)}</p>`).join("");
     const secoes = [];
-    if (item.notaReino) secoes.push(`<section class="secao"><h3>Em ${escapar(estado.reino.nome)}</h3><p class="nota-reino">${destacar(item.notaReino, termos)}</p></section>`);
     if (item.ataque) secoes.push(`<section class="secao"><h3>Ataque</h3><div class="ataque">${escapar(item.ataque)}</div></section>`);
     secoes.push(`<section class="secao"><h3>Descrição</h3>${item.descricao ? paragrafos(item.descricao) : '<p class="pendente">Descrição ainda não cadastrada.</p>'}</section>`);
     if (item.propriedades) secoes.push(`<section class="secao"><h3>Propriedades</h3>${paragrafos(item.propriedades)}</section>`);
-    if (item.duvida) secoes.push(`<section class="secao"><h3>A confirmar</h3><p class="duvida">${escapar(item.duvida)}</p></section>`);
-    if (item.justificativa) secoes.push(`<section class="secao"><h3>Base do preço</h3><p class="justificativa">${escapar(item.justificativa)}</p></section>`);
 
     $("ficha").innerHTML = `
       <button type="button" class="voltar" data-acao="voltar">← Voltar para a lista</button>
@@ -345,15 +339,12 @@
     const regionais = new Map(estado.regionais.filter((r) => r.reino_id === reinoId).map((r) => [r.item_id, r]));
     estado.vista = estado.itens.map((i) => {
       const r = regionais.get(i.id);
-      if (!r) return { ...i, semCotacao: false, notaReino: null, precoGeral: i.preco };
+      if (!r) return { ...i, semCotacao: false };
       return {
         ...i,
         preco: r.status === "disponivel" ? Number(r.preco) : null,
         esgotado: r.status === "esgotado",
         semCotacao: r.status === "sem_cotacao",
-        palpite: r.palpite || i.palpite,
-        notaReino: r.nota,
-        precoGeral: i.preco,
       };
     });
   }
@@ -362,7 +353,6 @@
     $("abas-reinos").innerHTML = estado.reinos
       .map((r) => `<button type="button" role="tab" class="aba" data-id="${r.id}" aria-selected="${estado.reino?.id === r.id}">${escapar(r.nome)}</button>`)
       .join("");
-    $("contexto-reino").textContent = estado.reino?.descricao || "";
   }
 
   function escolherReino(id, atualizarEndereco = true) {
@@ -385,9 +375,9 @@
     try {
       const [categorias, itens, reinos, regionais] = await Promise.all([
         buscar("categorias?select=id,nome,ordem&order=ordem"),
-        buscar("itens?select=id,categoria_id,nome,preco,unidade,esgotado,descricao,ordem,tags,peso_kg,fonte,ataque,propriedades,palpite,justificativa,duvida&order=ordem"),
-        buscar("reinos?select=id,nome,ordem,descricao&order=ordem"),
-        buscar("precos_regionais?select=item_id,reino_id,status,preco,palpite,nota"),
+        buscar("itens?select=id,categoria_id,nome,preco,unidade,esgotado,descricao,ordem,tags,peso_kg,fonte,ataque,propriedades&order=ordem"),
+        buscar("reinos?select=id,nome,ordem&order=ordem"),
+        buscar("precos_regionais?select=item_id,reino_id,status,preco"),
       ]);
       estado.reinos = reinos;
       estado.regionais = regionais;
