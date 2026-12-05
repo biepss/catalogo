@@ -9,6 +9,12 @@ Os dados ficam no projeto Supabase **Catalogo**.
 - O navegador lê as tabelas `categorias` e `itens` direto da API do Supabase com a chave publicável.
 - O banco só aceita leitura pública (RLS + `grant select`). Ninguém consegue alterar preços pelo site.
 
+## Reinos
+
+O site tem uma aba por reino (Astapor e Valkarya). A tabela `precos_regionais` guarda só o que muda em cada reino
+(`status` = `disponivel`, `esgotado` ou `sem_cotacao`, preço e se o preço é `palpite`); o resto usa o preço geral de `itens`.
+Os dados ficam em `dados/precos_regionais.tsv` e entram no mesmo `seed.sql`.
+
 ## Busca
 
 - Tolera erros de digitação (ex.: `espda longa`), mas só mostra resultados aproximados quando não há nenhum exato.

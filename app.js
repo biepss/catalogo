@@ -1,7 +1,7 @@
 (function () {
   const cfg = window.CATALOGO_CONFIG;
   const estado = {
-    itens: [], categorias: [], categoria: null, busca: "", ordenar: "auto",
+    itens: [], vista: [], categorias: [], reinos: [], regionais: [], reino: null, categoria: null, busca: "", ordenar: "auto",
     esconderEsgotados: false, precoMin: null, precoMax: null, sugestaoAtiva: -1,
   };
 
@@ -95,10 +95,11 @@
     const esgotado = estado.esconderEsgotados ? false : filtros.esgotado;
 
     let lista = [];
-    for (const item of estado.itens) {
+    for (const item of estado.vista) {
       if (estado.categoria !== null && item.categoria_id !== estado.categoria) continue;
-      if (esgotado !== null && item.esgotado !== esgotado) continue;
-      if ((min !== null || max !== null) && item.esgotado) continue;
+      if (esgotado === true && !item.esgotado) continue;
+      if (esgotado === false && item.preco === null) continue;
+      if ((min !== null || max !== null) && item.preco === null) continue;
       if (min !== null && item.preco < min) continue;
       if (max !== null && item.preco > max) continue;
       const r = termos.length ? relevancia(item, termos) : { pontos: 1, aproximado: false };
@@ -109,7 +110,7 @@
     if (lista.some((i) => !i._aproximado)) lista = lista.filter((i) => !i._aproximado);
 
     const porPreco = (dir) => (a, b) => {
-      if (a.esgotado !== b.esgotado) return a.esgotado ? 1 : -1;
+      if ((a.preco === null) !== (b.preco === null)) return a.preco === null ? 1 : -1;
       return dir * ((a.preco ?? 0) - (b.preco ?? 0)) || a.nome.localeCompare(b.nome, "pt-BR");
     };
     if (estado.ordenar === "nome") lista.sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
@@ -150,19 +151,25 @@
 
   function precoTexto(item) {
     if (item.esgotado) return "Esgotado";
+    if (item.semCotacao) return "Sem cotação";
     return `T$ ${formatoPreco.format(item.preco)}${item.unidade ? ` / ${item.unidade}` : ""}`;
   }
 
   function precoHtml(item) {
     if (item.esgotado) return '<span class="selo-esgotado">Esgotado</span>';
+    if (item.semCotacao) return '<span class="selo-sem-cotacao">Sem cotação</span>';
     const sal = textoSalario(item.preco);
-    return `${escapar(precoTexto(item))}${sal ? `<span class="salario">${sal}</span>` : ""}`;
+    const palpite = item.palpite ? '<span class="selo-palpite" title="Preço estimado, ainda não confirmado">palpite</span> ' : "";
+    const geral = item.precoGeral !== null && item.precoGeral !== item.preco
+      ? `<span class="geral">geral: T$ ${formatoPreco.format(item.precoGeral)}</span>` : "";
+    return `${palpite}${escapar(precoTexto(item))}${geral}${sal ? `<span class="salario">${sal}</span>` : ""}`;
   }
 
   function linhaHtml(item, termos, mostrarCategoria) {
     const cat = mostrarCategoria ? `<span class="cat">${escapar(item.categoria)}</span>` : "";
     const aprox = item._aproximado ? '<span class="aproximado">resultado aproximado</span>' : "";
-    const desc = item.descricao ? `<div class="desc">${destacar(item.descricao, termos)}</div>` : "";
+    const nota = item.notaReino ? `<div class="desc nota-reino">${escapar(estado.reino?.nome || "")}: ${destacar(item.notaReino, termos)}</div>` : "";
+    const desc = (item.descricao ? `<div class="desc">${destacar(item.descricao, termos)}</div>` : "") + nota;
     return `<div class="item" id="item-${item.id}"><div class="nome">${destacar(item.nome, termos)}${cat}${aprox}</div><div class="preco">${precoHtml(item)}</div>${desc}</div>`;
   }
 
@@ -183,9 +190,11 @@
     const { lista, termos, filtros } = filtrar();
     renderAtivos(filtros);
     const esgotados = lista.filter((i) => i.esgotado).length;
-    $("resumo").textContent = lista.length
-      ? `${lista.length} ${lista.length === 1 ? "item" : "itens"}${esgotados ? `, ${esgotados} esgotado${esgotados > 1 ? "s" : ""}` : ""}`
-      : "";
+    const semCotacao = lista.filter((i) => i.semCotacao).length;
+    const partes = [`${lista.length} ${lista.length === 1 ? "item" : "itens"}`];
+    if (esgotados) partes.push(`${esgotados} esgotado${esgotados > 1 ? "s" : ""}`);
+    if (semCotacao) partes.push(`${semCotacao} sem cotação`);
+    $("resumo").textContent = lista.length ? partes.join(", ") : "";
     if (!lista.length) { $("lista").innerHTML = '<p class="vazio">Nenhum item encontrado.</p>'; return; }
 
     if (estado.ordenar === "auto" && !termos.length) {
@@ -205,7 +214,7 @@
   function sugestoes() {
     const { termos } = interpretar(estado.busca);
     if (!termos.length) return [];
-    return estado.itens
+    return estado.vista
       .filter((i) => estado.categoria === null || i.categoria_id === estado.categoria)
       .map((i) => ({ item: i, ...relevancia(i, termos) }))
       .filter((s) => s.pontos)
@@ -232,7 +241,7 @@
   }
 
   function escolherSugestao(id) {
-    const item = estado.itens.find((i) => i.id === id);
+    const item = estado.vista.find((i) => i.id === id);
     if (!item) return;
     estado.busca = item.nome;
     $("busca").value = item.nome;
@@ -272,6 +281,42 @@
     render();
   }
 
+  // ---------- Reinos ----------
+
+  // Aplica os preços do reino escolhido sobre o preço geral do catálogo.
+  function aplicarReino() {
+    const reinoId = estado.reino?.id;
+    const regionais = new Map(estado.regionais.filter((r) => r.reino_id === reinoId).map((r) => [r.item_id, r]));
+    estado.vista = estado.itens.map((i) => {
+      const r = regionais.get(i.id);
+      if (!r) return { ...i, semCotacao: false, palpite: false, notaReino: null, precoGeral: i.preco };
+      return {
+        ...i,
+        preco: r.status === "disponivel" ? Number(r.preco) : null,
+        esgotado: r.status === "esgotado",
+        semCotacao: r.status === "sem_cotacao",
+        palpite: r.palpite,
+        notaReino: r.nota,
+        precoGeral: i.preco,
+      };
+    });
+  }
+
+  function renderReinos() {
+    $("abas-reinos").innerHTML = estado.reinos
+      .map((r) => `<button type="button" role="tab" class="aba" data-id="${r.id}" aria-selected="${estado.reino?.id === r.id}">${escapar(r.nome)}</button>`)
+      .join("");
+    $("contexto-reino").textContent = estado.reino?.descricao || "";
+  }
+
+  function escolherReino(id, atualizarEndereco = true) {
+    estado.reino = estado.reinos.find((r) => r.id === id) || estado.reinos[0] || null;
+    if (atualizarEndereco && estado.reino) history.replaceState(null, "", `#${normalizar(estado.reino.nome)}`);
+    aplicarReino();
+    renderReinos();
+    render();
+  }
+
   // ---------- Dados ----------
 
   async function buscar(caminho) {
@@ -282,10 +327,14 @@
 
   async function iniciar() {
     try {
-      const [categorias, itens] = await Promise.all([
+      const [categorias, itens, reinos, regionais] = await Promise.all([
         buscar("categorias?select=id,nome,ordem&order=ordem"),
         buscar("itens?select=id,categoria_id,nome,preco,unidade,esgotado,descricao,ordem&order=ordem"),
+        buscar("reinos?select=id,nome,ordem,descricao&order=ordem"),
+        buscar("precos_regionais?select=item_id,reino_id,status,preco,palpite,nota"),
       ]);
+      estado.reinos = reinos;
+      estado.regionais = regionais;
       const nomes = new Map(categorias.map((c) => [c.id, c.nome]));
       estado.categorias = categorias;
       estado.itens = itens.map((i) => {
@@ -300,7 +349,8 @@
         };
       });
       renderCategorias();
-      render();
+      const doEndereco = reinos.find((r) => normalizar(r.nome) === decodeURIComponent(location.hash.slice(1)));
+      escolherReino((doEndereco || reinos[0])?.id, false);
     } catch (e) {
       console.error(e);
       $("resumo").textContent = "";
@@ -331,6 +381,18 @@
   $("sugestoes").addEventListener("mousedown", (e) => {
     const li = e.target.closest("li");
     if (li) { e.preventDefault(); escolherSugestao(Number(li.dataset.id)); }
+  });
+
+  $("abas-reinos").addEventListener("click", (e) => {
+    const aba = e.target.closest(".aba");
+    if (aba) escolherReino(Number(aba.dataset.id));
+  });
+  $("abas-reinos").addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const i = estado.reinos.indexOf(estado.reino);
+    const prox = estado.reinos[(i + (e.key === "ArrowRight" ? 1 : -1) + estado.reinos.length) % estado.reinos.length];
+    escolherReino(prox.id);
+    $("abas-reinos").querySelector('[aria-selected="true"]')?.focus();
   });
 
   $("botao-categoria").addEventListener("click", () => abrirPainel($("painel-categorias").hidden));

@@ -170,11 +170,11 @@ from (values
   ('Venenos', 'Fogo líquido', 600, null, false, null, 149),
   ('Venenos', 'Fumaça onírica', 150, null, false, null, 150),
   ('Venenos', 'Gás moroso', 60, null, false, null, 151),
-  ('Venenos', 'Morte Branca', null, null, true, null, 152),
+  ('Venenos', 'Morte Branca', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 152),
   ('Venenos', 'Névoa tóxica', 100, null, false, null, 153),
   ('Venenos', 'Peçonha comum', 15, null, false, null, 154),
   ('Venenos', 'Peçonha concentrada', 100, null, false, null, 155),
-  ('Venenos', 'Peçonha Flamejante', null, null, true, null, 156),
+  ('Venenos', 'Peçonha Flamejante', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 156),
   ('Venenos', 'Peçonha irritante', 10, null, false, null, 157),
   ('Venenos', 'Peçonha potente', 200, null, false, null, 158),
   ('Venenos', 'Riso de Nimb', 150, null, false, null, 159),
@@ -204,9 +204,9 @@ from (values
   ('Preparados alquímicos, cosméticos e medicamentos', 'Essência de mana pura', 150, null, false, null, 183),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Estalinho Gury', 40, null, false, null, 184),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Éter elemental', 60, null, false, 'Preço regional: em Valkarya, T$ 30. Nos outros mercados, T$ 60.', 185),
-  ('Preparados alquímicos, cosméticos e medicamentos', 'Extrato de gelo eterno', null, null, true, null, 186),
+  ('Preparados alquímicos, cosméticos e medicamentos', 'Extrato de gelo eterno', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 186),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Extrato de oxxdon', 180, null, false, 'Esgotado em Astapor. Nos outros mercados, a cotação registrada é T$ 180.', 187),
-  ('Preparados alquímicos, cosméticos e medicamentos', 'Fígado de Lagarto-trovão', null, null, true, null, 188),
+  ('Preparados alquímicos, cosméticos e medicamentos', 'Fígado de Lagarto-trovão', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 188),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Fogo alquímico', 15, null, false, null, 189),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Frasco abissal', 300, null, false, 'Cotação registrada em Tauron. Ainda não confirmada nas outras regiões.', 190),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Granada redentora', 200, null, false, null, 191),
@@ -225,19 +225,19 @@ from (values
   ('Preparados alquímicos, cosméticos e medicamentos', 'Pó de cinza', 5, null, false, null, 204),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Pó do aparecimento', 30, null, false, null, 205),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Pó do desaparecimento', 30, null, false, null, 206),
-  ('Preparados alquímicos, cosméticos e medicamentos', 'Poção da Coragem', null, null, true, null, 207),
+  ('Preparados alquímicos, cosméticos e medicamentos', 'Poção da Coragem', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 207),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Primer Defesa Blindada', 5, null, false, null, 208),
-  ('Preparados alquímicos, cosméticos e medicamentos', 'Saliva Ácida', null, null, true, null, 209),
+  ('Preparados alquímicos, cosméticos e medicamentos', 'Saliva Ácida', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 209),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Santa granada de mão', 160, null, false, null, 210),
-  ('Preparados alquímicos, cosméticos e medicamentos', 'Seiva Rubra', null, null, true, null, 211),
+  ('Preparados alquímicos, cosméticos e medicamentos', 'Seiva Rubra', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 211),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Semente Rubra', 500, null, false, 'T$ 500 com vendedores específicos. Há uma anotação de T$ 300 com outros vendedores, que ainda precisa de confirmação.', 212),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Soro rochoso', 60, null, false, null, 213),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Soro rubro', 50, null, false, null, 214),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Substrato de mana', 90, null, false, null, 215),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Tônico Revigorante', 20, null, false, 'Há uma segunda cotação de T$ 60 para um item com o mesmo nome. A diferença ainda não foi esclarecida.', 216),
-  ('Preparados alquímicos, cosméticos e medicamentos', 'Escama Companheira', null, null, true, null, 217),
-  ('Preparados alquímicos, cosméticos e medicamentos', 'Vitória Líquida', null, null, true, null, 218),
-  ('Preparados alquímicos, cosméticos e medicamentos', 'Tinta de acquarella', null, null, true, null, 219),
+  ('Preparados alquímicos, cosméticos e medicamentos', 'Escama Companheira', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 217),
+  ('Preparados alquímicos, cosméticos e medicamentos', 'Vitória Líquida', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 218),
+  ('Preparados alquímicos, cosméticos e medicamentos', 'Tinta de acquarella', null, null, true, 'Esgotado nos dois reinos por falta de exportadores.', 219),
   ('Preparados alquímicos, cosméticos e medicamentos', 'Turlin', 25, null, false, null, 220),
   ('Alimentação', 'Batata valkariana', 0.3, null, false, null, 221),
   ('Alimentação', 'Gorad quente', 0.3, null, false, null, 222),
@@ -277,4 +277,33 @@ from (values
 join public.categorias c on c.nome = v.categoria
 on conflict (categoria_id, nome) do update set preco = excluded.preco, unidade = excluded.unidade,
   esgotado = excluded.esgotado, descricao = excluded.descricao, ordem = excluded.ordem;
+insert into public.reinos (nome, ordem, descricao) values
+  ('Astapor', 1, 'Sequestros e sacrifícios de bruxas atingem pessoas e gado: derivados de gado estão mais caros. Munições de dirigíveis, cápsulas, raios de energia e barcos estão bloqueados para venda até a demanda do governo ser suprida.'),
+  ('Valkarya', 2, 'A rainha bancou o abastecimento do próprio bolso: os preços se mantêm e nada esgotou por falta de abastecimento (só faltam os itens sem exportador, que também faltam em Astapor). Ainda assim, é questão de tempo.')
+on conflict (nome) do update set ordem = excluded.ordem, descricao = excluded.descricao;
+insert into public.precos_regionais (item_id, reino_id, status, preco, palpite, nota)
+select i.id, r.id, v.status, v.preco::numeric, v.palpite, v.nota
+from (values
+  ('Astapor', 'Preparados alquímicos, cosméticos e medicamentos', 'Extrato de oxxdon', 'esgotado', null, false, 'Esgotado em Astapor.'),
+  ('Astapor', 'Veículos', 'Canoa', 'esgotado', null, false, 'Barcos e navios estão bloqueados para venda até a demanda do governo ser suprida.'),
+  ('Astapor', 'Veículos', 'Veleiro', 'esgotado', null, false, 'Barcos e navios estão bloqueados para venda até a demanda do governo ser suprida.'),
+  ('Astapor', 'Armaduras e escudos', 'Armadura de couro', 'disponivel', 26, true, 'Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Armaduras e escudos', 'Couro batido', 'disponivel', 46, true, 'Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Equipamentos de aventura', 'Algibeira', 'disponivel', 4, true, 'Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Equipamentos de aventura', 'Pergaminho (folha)', 'disponivel', 0.8, true, 'Feito de pele animal: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Equipamentos de aventura', 'Ração de viagem', 'disponivel', 0.9, true, 'Leva carne seca: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Alimentação', 'Ração de viagem (por dia)', 'disponivel', 0.3, true, 'Leva carne seca: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Vestuário e acessórios', 'Botas reforçadas', 'disponivel', 16, true, 'Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Vestuário e acessórios', 'Luva de pelica', 'disponivel', 4, true, 'Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Vestuário e acessórios', 'Sapatos de camurça', 'disponivel', 6.5, true, 'Couro animal: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Ferramentas e instrumentos', 'Sela', 'disponivel', 26, true, 'Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Astapor', 'Animais e acessórios', 'Alforje', 'disponivel', 13, true, 'Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.'),
+  ('Valkarya', 'Preparados alquímicos, cosméticos e medicamentos', 'Éter elemental', 'disponivel', 30, false, 'Preço local de Valkarya.'),
+  ('Valkarya', 'Preparados alquímicos, cosméticos e medicamentos', 'Perfume purpúrea', 'disponivel', 8, false, 'Preço local de Valkarya.')
+) as v(reino, categoria, nome, status, preco, palpite, nota)
+join public.reinos r on r.nome = v.reino
+join public.categorias c on c.nome = v.categoria
+join public.itens i on i.categoria_id = c.id and i.nome = v.nome
+on conflict (item_id, reino_id) do update set status = excluded.status, preco = excluded.preco,
+  palpite = excluded.palpite, nota = excluded.nota;
 commit;

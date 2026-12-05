@@ -37,6 +37,35 @@ sql.append(
     "on conflict (categoria_id, nome) do update set preco = excluded.preco, unidade = excluded.unidade,\n"
     "  esgotado = excluded.esgotado, descricao = excluded.descricao, ordem = excluded.ordem;"
 )
+
+REINOS = [
+    ("Astapor", "Sequestros e sacrifícios de bruxas atingem pessoas e gado: derivados de gado estão mais caros. "
+     "Munições de dirigíveis, cápsulas, raios de energia e barcos estão bloqueados para venda até a demanda do governo ser suprida."),
+    ("Valkarya", "A rainha bancou o abastecimento do próprio bolso: os preços se mantêm e nada esgotou por falta de abastecimento (só faltam os itens sem exportador, que também faltam em Astapor). "
+     "Ainda assim, é questão de tempo."),
+]
+sql.append("insert into public.reinos (nome, ordem, descricao) values")
+sql.append(",\n".join(f"  ({q(n)}, {i + 1}, {q(d)})" for i, (n, d) in enumerate(REINOS)))
+sql.append("on conflict (nome) do update set ordem = excluded.ordem, descricao = excluded.descricao;")
+
+regionais = list(csv.DictReader((raiz / "dados/precos_regionais.tsv").open(encoding="utf-8"), delimiter="\t"))
+nomes = {(l["categoria"], l["nome"]) for l in linhas}
+vals = []
+for r in regionais:
+    assert (r["categoria"], r["nome"]) in nomes, r
+    preco = r["preco"].replace(",", ".") or "null"
+    vals.append(f"  ({q(r['reino'])}, {q(r['categoria'])}, {q(r['nome'])}, {q(r['status'])}, {preco}, "
+                f"{'true' if r['palpite'] == 'sim' else 'false'}, {q(r['nota'])})")
+sql.append(
+    "insert into public.precos_regionais (item_id, reino_id, status, preco, palpite, nota)\n"
+    "select i.id, r.id, v.status, v.preco::numeric, v.palpite, v.nota\n"
+    "from (values\n" + ",\n".join(vals) + "\n) as v(reino, categoria, nome, status, preco, palpite, nota)\n"
+    "join public.reinos r on r.nome = v.reino\n"
+    "join public.categorias c on c.nome = v.categoria\n"
+    "join public.itens i on i.categoria_id = c.id and i.nome = v.nome\n"
+    "on conflict (item_id, reino_id) do update set status = excluded.status, preco = excluded.preco,\n"
+    "  palpite = excluded.palpite, nota = excluded.nota;"
+)
 sql.append("commit;")
 (raiz / "supabase/seed.sql").write_text("\n".join(sql) + "\n", encoding="utf-8")
-print(f"{len(categorias)} categorias, {len(linhas)} itens")
+print(f"{len(categorias)} categorias, {len(linhas)} itens, {len(regionais)} preços regionais")

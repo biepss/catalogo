@@ -11,10 +11,13 @@
     <div class="topo-conteudo">
       <h1>Catálogo de La Magie</h1>
       <p class="sub">Preços em T$ (Tibar). Salário médio: T$ 30 por mês. Custo de vida: T$ 25 por mês.</p>
+      <nav id="abas-reinos" class="abas" role="tablist" aria-label="Reinos"></nav>
     </div>
   </header>
 
   <main>
+    <p id="contexto-reino" class="contexto-reino"></p>
+
     <section class="filtros" aria-label="Filtros">
       <div class="busca-caixa">
         <input id="busca" type="search" placeholder="Buscar item, categoria ou região…" autocomplete="off"
@@ -50,7 +53,8 @@
   </main>
 
   <footer class="rodape">
-    O preço principal fica na coluna de preço; diferenças regionais aparecem na descrição do item.
+    Cada aba mostra os preços do reino. Quando o preço do reino difere do preço geral do catálogo, o geral aparece embaixo.
+    Preços marcados como <em>palpite</em> ainda não foram confirmados.
   </footer>
 
   <script src="config.js"></script>
