@@ -9,6 +9,24 @@ Os dados ficam no projeto Supabase **Catalogo**.
 - O navegador lê as tabelas `categorias` e `itens` direto da API do Supabase com a chave publicável.
 - O banco só aceita leitura pública (RLS + `grant select`). Ninguém consegue alterar preços pelo site.
 
+## Ficha do item
+
+A lista fica à esquerda e a ficha do item selecionado à direita (no celular, a ficha abre em tela cheia).
+A ficha usa as colunas opcionais de `itens`: `descricao`, `tags`, `peso_kg`, `fonte`, `ataque` e `propriedades`.
+Só aparece o que estiver preenchido.
+
+## Reinos
+
+O site tem uma aba por reino (Astapor e Valkarya). A tabela `precos_regionais` guarda só o que muda em cada reino
+(`status` = `disponivel`, `esgotado` ou `sem_cotacao`, preço e se o preço é `palpite`); o resto usa o preço geral de `itens`.
+Os dados ficam em `dados/precos_regionais.tsv` e entram no mesmo `seed.sql`.
+
+## Busca
+
+- Tolera erros de digitação (ex.: `espda longa`), mas só mostra resultados aproximados quando não há nenhum exato.
+- Entende filtros de preço e estado no meio do texto: `<50`, `>100`, `10-60`, `até 5`, `acima de 500`, `esgotado`, `disponível`.
+- Sugestões enquanto digita (setas + Enter), e `/` foca a busca.
+
 ## Regras de dados
 
 - `preco` em T$, com mínimo de T$ 0,1.
@@ -22,7 +40,7 @@ Por enquanto, pelo painel do Supabase (Table Editor → `itens`).
 
 Para recriar o catálogo do zero a partir do arquivo:
 
-1. Edite `dados/catalogo.tsv` (separado por tabulação; use `Esgotado` na coluna de preço quando for o caso).
+1. Edite `dados/catalogo.tsv` (separado por tabulação; use `Esgotado` na coluna de preço quando for o caso; quebras de linha nas descrições são escritas como `\n`).
 2. Rode `python3 scripts/gerar_seed.py` para gerar `supabase/seed.sql`.
 3. Rode o `seed.sql` no SQL Editor do Supabase. Ele atualiza os itens que já existem pelo nome.
 

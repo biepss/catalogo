@@ -4,37 +4,80 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Catálogo de La Magie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Alegreya:wght@400;500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topo">
-    <div class="topo-conteudo">
-      <h1>Catálogo de La Magie</h1>
-      <p class="sub">Preços em T$ (Tibar). Salário médio: T$ 30 por mês. Custo de vida: T$ 25 por mês.</p>
-    </div>
+    <h1>Catálogo de La Magie</h1>
+    <p class="sub">Preços em T$ (Tibar) · salário médio T$ 30/mês · custo de vida T$ 25/mês</p>
   </header>
 
-  <main>
-    <section class="filtros" aria-label="Filtros">
-      <input id="busca" type="search" placeholder="Buscar item, categoria ou região…" autocomplete="off" aria-label="Buscar">
-      <div class="linha-filtros">
-        <select id="ordenar" aria-label="Ordenar">
-          <option value="catalogo">Ordem do catálogo</option>
-          <option value="nome">Nome (A–Z)</option>
-          <option value="preco-asc">Preço (menor primeiro)</option>
-          <option value="preco-desc">Preço (maior primeiro)</option>
-        </select>
-        <label class="check"><input id="esconder-esgotados" type="checkbox"> Esconder esgotados</label>
+  <section class="painel-filtros" aria-label="Filtros">
+    <div class="campo campo-busca">
+      <label for="busca">Buscar</label>
+      <div class="busca-caixa">
+        <input id="busca" type="search" placeholder="Buscar por nome, descrição, região…  ( / )" autocomplete="off"
+               role="combobox" aria-expanded="false" aria-controls="sugestoes" aria-autocomplete="list">
+        <ul id="sugestoes" class="sugestoes" role="listbox" hidden></ul>
       </div>
-      <div id="categorias" class="chips" role="group" aria-label="Categorias"></div>
+    </div>
+    <div class="campo">
+      <span class="rotulo-campo" id="rotulo-categoria">Categoria</span>
+      <div class="seletor">
+        <button id="botao-categoria" type="button" class="controle botao-categoria" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="rotulo-categoria categoria-atual">
+          <span id="categoria-atual">Todas as categorias</span><span class="seta" aria-hidden="true">▾</span>
+        </button>
+        <div id="painel-categorias" class="painel" role="listbox" aria-label="Categorias" hidden></div>
+      </div>
+    </div>
+    <div class="campo">
+      <span class="rotulo-campo">Preço (T$)</span>
+      <div class="faixa">
+        <input id="preco-min" class="controle" type="number" min="0" step="0.1" placeholder="mín." inputmode="decimal" aria-label="Preço mínimo">
+        <span>a</span>
+        <input id="preco-max" class="controle" type="number" min="0" step="0.1" placeholder="máx." inputmode="decimal" aria-label="Preço máximo">
+      </div>
+    </div>
+    <div class="campo">
+      <label for="ordenar">Ordenar por</label>
+      <select id="ordenar" class="controle">
+        <option value="auto">Padrão</option>
+        <option value="nome">Nome (A–Z)</option>
+        <option value="preco-asc">Preço (menor primeiro)</option>
+        <option value="preco-desc">Preço (maior primeiro)</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="barra-reino" aria-label="Reino">
+    <span class="rotulo-campo">Reino</span>
+    <nav id="abas-reinos" class="abas" role="tablist" aria-label="Reinos"></nav>
+    <p id="contexto-reino" class="contexto-reino"></p>
+    <label class="check"><input id="esconder-esgotados" type="checkbox"> Esconder esgotados</label>
+  </section>
+
+  <div id="ativos" class="ativos" aria-live="polite"></div>
+
+  <main class="area">
+    <section class="coluna-lista" aria-label="Itens">
+      <div class="cabecalho-lista">
+        <h2>Itens</h2>
+        <span id="resumo" class="resumo" aria-live="polite">carregando…</span>
+      </div>
+      <div id="lista" class="lista" role="listbox" aria-label="Itens" tabindex="0"></div>
     </section>
 
-    <p id="resumo" class="resumo" aria-live="polite">Carregando catálogo…</p>
-    <div id="lista"></div>
+    <article id="ficha" class="ficha" aria-live="polite">
+      <p class="ficha-vazia">Escolha um item na lista para ver a ficha.</p>
+    </article>
   </main>
 
   <footer class="rodape">
-    O preço principal fica na coluna de preço; diferenças regionais aparecem na descrição do item.
+    Dicas de busca: <code>&lt;50</code>, <code>&gt;100</code>, <code>10-60</code>, <code>até 5</code>, <code>esgotado</code>, <code>disponível</code>.
+    Erros de digitação são tolerados. Preços marcados como <em>palpite</em> ainda não foram confirmados.
   </footer>
 
   <script src="config.js"></script>

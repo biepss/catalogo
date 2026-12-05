@@ -1,0 +1,59 @@
+reino	categoria	nome	status	preco	palpite	nota
+Astapor	Armaduras e escudos	Armadura de couro	disponivel	26	sim	Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Armaduras e escudos	Couro batido	disponivel	46	sim	Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Armaduras e escudos	Gibão de peles	disponivel	33	sim	Derivado de gado: +30%. Camadas de peles e couro de animais.
+Astapor	Armaduras e escudos	Escudo de Couro	disponivel	4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Equipamentos de aventura	Algibeira	disponivel	4	sim	Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Equipamentos de aventura	Mochila de aventureiro	disponivel	10	sim	Derivado de gado: +30%. Mochila de couro reforçado.
+Astapor	Equipamentos de aventura	Pergaminho (folha)	disponivel	0,8	sim	Feito de pele animal: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Equipamentos de aventura	Ração de viagem	disponivel	0,9	sim	Leva carne seca: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Equipamentos de aventura	Aljava	disponivel	2,5	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Equipamentos de aventura	Odre	disponivel	4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Ferramentas e instrumentos	Sela	disponivel	26	sim	Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Vestuário e acessórios	Botas reforçadas	disponivel	16	sim	Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Vestuário e acessórios	Capa pesada	disponivel	13	sim	Derivado de gado: +30%. Capa grossa de couro.
+Astapor	Vestuário e acessórios	Casaco longo	disponivel	16	sim	Derivado de gado: +30%. Peles ou couro grosso forrado com lã.
+Astapor	Vestuário e acessórios	Luva de pelica	disponivel	4	sim	Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Vestuário e acessórios	Sapatos de camurça	disponivel	6,5	sim	Couro animal: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Vestuário e acessórios	Avental de forja	disponivel	60	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Vestuário e acessórios	Botas de camurça	disponivel	12	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Vestuário e acessórios	Cinto de utilidades	disponivel	39	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Vestuário e acessórios	Elmo leve	disponivel	12	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Vestuário e acessórios	Jaqueta de couro	disponivel	12	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Vestuário e acessórios	Luva de falcoaria	disponivel	12	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Vestuário e acessórios	Sapatos confortáveis	disponivel	4,5	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Vestuário e acessórios	Sapatos de salto alto	disponivel	14	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Preparados alquímicos, cosméticos e medicamentos	Extrato de oxxdon	esgotado			Esgotado em Astapor.
+Valkarya	Preparados alquímicos, cosméticos e medicamentos	Perfume purpúrea	disponivel	8		Preço local de Valkarya (catálogo).
+Valkarya	Preparados alquímicos, cosméticos e medicamentos	Éter elemental	disponivel	30		Preço local de Valkarya (catálogo).
+Astapor	Alimentação	Gorad quente	disponivel	0,4	sim	Derivado de gado: +30%. Servido com leite.
+Astapor	Alimentação	Macarrão de Yuvalin	disponivel	0,4	sim	Derivado de gado: +30%. Leva bacon e creme de leite.
+Astapor	Alimentação	Ração de viagem (por dia)	disponivel	0,3	sim	Leva carne seca: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Alimentação	Ração diária	disponivel	0,7	sim	Derivado de gado: +30%. Leva carne seca, como a ração de viagem.
+Astapor	Alimentação	Assado de carnes	disponivel	0,7	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Assado deheoni	disponivel	0,4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Baba de troll	disponivel	0,7	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Carne (ingrediente)	disponivel	0,4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Ensopado reforçado	disponivel	0,4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Estrogonofe	disponivel	0,4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Pizza	disponivel	0,4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Porco (ingrediente)	disponivel	0,3	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Porco deheoni	disponivel	0,7	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Pão de bacon	disponivel	0,4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Pão de queijo	disponivel	0,4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Alimentação	Salada imperial	disponivel	0,4	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Animais e acessórios	Alforje	disponivel	13	sim	Couro de gado: alta de cerca de 30% pelos ataques ao rebanho.
+Astapor	Animais e acessórios	Trobo	disponivel	65	sim	Derivado de gado: +30%. O trobo é animal de criação (o T20 o lista junto de ovelha e gado).
+Astapor	Animais e acessórios	Arreios namalkahnianos	disponivel	39	sim	Derivado de gado: +30% (palpite, mesmo índice da thread do site).
+Astapor	Veículos	Canoa	esgotado			Barcos e navios estão bloqueados para venda até a demanda do governo ser suprida.
+Astapor	Veículos	Bote	esgotado			Barcos bloqueados para venda até a demanda do governo ser suprida.
+Astapor	Veículos	Jangada	esgotado			Barcos bloqueados para venda até a demanda do governo ser suprida.
+Astapor	Serviços	Condução terrestre (km)	disponivel	0,3	sim	Mão de obra e estradas: +30%. Estradas mais perigosas com os sequestros e menos gente disposta a trabalhar.
+Astapor	Serviços	Mensageiro (km)	disponivel	0,3	sim	Mão de obra e estradas: +30%. Estradas mais perigosas com os sequestros e menos gente disposta a trabalhar.
+Astapor	Serviços	Mercenário: capangas iniciantes (por cena)	disponivel	12	sim	Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.
+Astapor	Serviços	Mercenário: capangas veteranos (por cena)	disponivel	39	sim	Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.
+Astapor	Serviços	Mercenário: parceiro iniciante (por cena)	disponivel	4	sim	Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.
+Astapor	Serviços	Mercenário: parceiro veterano (por cena)	disponivel	20	sim	Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.
+Astapor	Serviços	Trabalhador braçal (diária)	disponivel	0,9	sim	Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.
+Astapor	Serviços	Trabalhador qualificado (diária)	disponivel	1,5	sim	Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.
+Astapor	Veículos	Veleiro	esgotado			Barcos e navios estão bloqueados para venda até a demanda do governo ser suprida.
