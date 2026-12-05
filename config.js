@@ -3,5 +3,4 @@
 window.CATALOGO_CONFIG = {
   supabaseUrl: "https://lvysfwufhcophtqliqal.supabase.co",
   supabaseKey: "sb_publishable_irl3h50AFLmStS0d_39_Og_S7GsDIeQ",
-  salarioMedio: 30,
 };

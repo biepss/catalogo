@@ -141,14 +141,6 @@
     return aberto ? saida + "</mark>" : saida;
   }
 
-  function textoSalario(preco) {
-    const fracao = preco / cfg.salarioMedio;
-    if (fracao < 0.1) return "";
-    if (fracao < 1) return `${Math.round(fracao * 100)}% do salário médio`;
-    const meses = fracao >= 10 ? Math.round(fracao) : Math.round(fracao * 10) / 10;
-    return `${formatoPreco.format(meses)} ${meses === 1 ? "salário médio" : "salários médios"}`;
-  }
-
   function precoTexto(item) {
     if (item.esgotado) return "Esgotado";
     if (item.semCotacao) return "Sem cotação";
@@ -231,12 +223,7 @@
       item.esgotado ? '<span class="tag esgotado">esgotado</span>' : "",
     ].join("");
 
-    let valorPreco;
-    if (item.esgotado || item.semCotacao) valorPreco = escapar(precoTexto(item));
-    else {
-      const sal = textoSalario(item.preco);
-      valorPreco = `${escapar(precoTexto(item))}${sal ? `<small>${sal}</small>` : ""}`;
-    }
+    const valorPreco = escapar(precoTexto(item));
     const caixas = [
       ["Preço", valorPreco],
       ["Peso", item.peso_kg !== null && item.peso_kg !== undefined ? `${formatoPeso.format(item.peso_kg)} kg` : "—"],
