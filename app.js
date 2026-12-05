@@ -1,7 +1,7 @@
 (function () {
   const cfg = window.CATALOGO_CONFIG;
   const estado = {
-    itens: [], vista: [], categorias: [], reinos: [], regionais: [], reino: null, categoria: null, busca: "", ordenar: "auto",
+    itens: [], vista: [], visiveis: [], selecionado: null, categorias: [], reinos: [], regionais: [], reino: null, categoria: null, busca: "", ordenar: "auto",
     esconderEsgotados: false, precoMin: null, precoMax: null, sugestaoAtiva: -1,
   };
 
@@ -155,22 +155,20 @@
     return `T$ ${formatoPreco.format(item.preco)}${item.unidade ? ` / ${item.unidade}` : ""}`;
   }
 
-  function precoHtml(item) {
-    if (item.esgotado) return '<span class="selo-esgotado">Esgotado</span>';
-    if (item.semCotacao) return '<span class="selo-sem-cotacao">Sem cotação</span>';
-    const sal = textoSalario(item.preco);
-    const palpite = item.palpite ? '<span class="selo-palpite" title="Preço estimado, ainda não confirmado">palpite</span> ' : "";
-    const geral = item.precoGeral !== null && item.precoGeral !== item.preco
-      ? `<span class="geral">geral: T$ ${formatoPreco.format(item.precoGeral)}</span>` : "";
-    return `${palpite}${escapar(precoTexto(item))}${geral}${sal ? `<span class="salario">${sal}</span>` : ""}`;
-  }
+  const formatoPeso = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
 
   function linhaHtml(item, termos, mostrarCategoria) {
-    const cat = mostrarCategoria ? `<span class="cat">${escapar(item.categoria)}</span>` : "";
-    const aprox = item._aproximado ? '<span class="aproximado">resultado aproximado</span>' : "";
-    const nota = item.notaReino ? `<div class="desc nota-reino">${escapar(estado.reino?.nome || "")}: ${destacar(item.notaReino, termos)}</div>` : "";
-    const desc = (item.descricao ? `<div class="desc">${destacar(item.descricao, termos)}</div>` : "") + nota;
-    return `<div class="item" id="item-${item.id}"><div class="nome">${destacar(item.nome, termos)}${cat}${aprox}</div><div class="preco">${precoHtml(item)}</div>${desc}</div>`;
+    const meta = [mostrarCategoria ? item.categoria : null, ...(item.tags || []).slice(0, 2)].filter(Boolean);
+    let preco;
+    if (item.esgotado) preco = '<span class="esg">Esgotado</span>';
+    else if (item.semCotacao) preco = '<span class="esg">Sem cotação</span>';
+    else preco = `${item.palpite ? '<span class="palp">palpite</span> ' : ""}${escapar(precoTexto(item))}`;
+    const peso = item.peso_kg !== null && item.peso_kg !== undefined ? `<small>${formatoPeso.format(item.peso_kg)} kg</small>` : "";
+    return `<div class="linha" role="option" id="linha-${item.id}" data-id="${item.id}" aria-selected="${item.id === estado.selecionado}">
+      <div class="linha-nome">${destacar(item.nome, termos)}</div>
+      <div class="linha-preco">${preco}${peso}</div>
+      ${meta.length ? `<div class="linha-meta">${meta.map(escapar).join(" · ")}</div>` : ""}
+    </div>`;
   }
 
   function renderAtivos(filtros) {
@@ -182,31 +180,91 @@
     if (filtros.esgotado === true) tags.push(["estado", "só esgotados"]);
     if (filtros.esgotado === false) tags.push(["estado", "só disponíveis"]);
     $("ativos").innerHTML = tags
-      .map(([tipo, texto]) => `<button type="button" class="tag" data-tipo="${tipo}" title="Remover filtro">${escapar(texto)} <span aria-hidden="true">×</span></button>`)
+      .map(([tipo, texto]) => `<button type="button" class="tag-filtro" data-tipo="${tipo}" title="Remover filtro">${escapar(texto)}<span aria-hidden="true">×</span></button>`)
       .join("");
   }
 
   function render() {
     const { lista, termos, filtros } = filtrar();
+    estado.visiveis = lista;
     renderAtivos(filtros);
     const esgotados = lista.filter((i) => i.esgotado).length;
-    const semCotacao = lista.filter((i) => i.semCotacao).length;
     const partes = [`${lista.length} ${lista.length === 1 ? "item" : "itens"}`];
     if (esgotados) partes.push(`${esgotados} esgotado${esgotados > 1 ? "s" : ""}`);
-    if (semCotacao) partes.push(`${semCotacao} sem cotação`);
-    $("resumo").textContent = lista.length ? partes.join(", ") : "";
-    if (!lista.length) { $("lista").innerHTML = '<p class="vazio">Nenhum item encontrado.</p>'; return; }
+    $("resumo").textContent = partes.join(" · ");
 
-    if (estado.ordenar === "auto" && !termos.length) {
+    if (!lista.length) {
+      $("lista").innerHTML = '<p class="vazio">Nenhum item encontrado.</p>';
+    } else if (estado.ordenar === "auto" && !termos.length && estado.categoria === null) {
       const grupos = new Map();
       for (const i of lista) { if (!grupos.has(i.categoria_id)) grupos.set(i.categoria_id, []); grupos.get(i.categoria_id).push(i); }
       $("lista").innerHTML = estado.categorias
         .filter((c) => grupos.has(c.id))
-        .map((c) => `<section class="grupo"><h2>${escapar(c.nome)}</h2><div class="tabela">${grupos.get(c.id).map((i) => linhaHtml(i, termos, false)).join("")}</div></section>`)
+        .map((c) => `<h3 class="grupo-titulo">${escapar(c.nome)}</h3>${grupos.get(c.id).map((i) => linhaHtml(i, termos, false)).join("")}`)
         .join("");
     } else {
-      $("lista").innerHTML = `<section class="grupo"><div class="tabela">${lista.map((i) => linhaHtml(i, termos, estado.categoria === null)).join("")}</div></section>`;
+      $("lista").innerHTML = lista.map((i) => linhaHtml(i, termos, estado.categoria === null)).join("");
     }
+
+    // Mantém a ficha num item visível: o selecionado, se ainda estiver na lista, ou o primeiro.
+    if (!lista.some((i) => i.id === estado.selecionado)) estado.selecionado = lista[0]?.id ?? null;
+    marcarSelecionado();
+    renderFicha(termos);
+  }
+
+  function marcarSelecionado() {
+    for (const el of $("lista").querySelectorAll(".linha")) el.setAttribute("aria-selected", String(Number(el.dataset.id) === estado.selecionado));
+    if (estado.selecionado !== null) $("lista").setAttribute("aria-activedescendant", `linha-${estado.selecionado}`);
+  }
+
+  // ---------- Ficha do item ----------
+
+  function renderFicha(termos = interpretar(estado.busca).termos) {
+    const item = estado.vista.find((i) => i.id === estado.selecionado);
+    if (!item) { $("ficha").innerHTML = '<p class="ficha-vazia">Escolha um item na lista para ver a ficha.</p>'; return; }
+
+    const sub = [item.categoria, ...(item.tags || [])].join(" · ");
+    const tags = [
+      `<span class="tag forte">${escapar(item.categoria)}</span>`,
+      ...(item.tags || []).map((t) => `<span class="tag">${escapar(t)}</span>`),
+      estado.reino ? `<span class="tag reino">${escapar(estado.reino.nome)}</span>` : "",
+      item.palpite ? '<span class="tag palpite" title="Preço estimado, ainda não confirmado">preço palpite</span>' : "",
+      item.esgotado ? '<span class="tag esgotado">esgotado</span>' : "",
+    ].join("");
+
+    let valorPreco;
+    if (item.esgotado || item.semCotacao) valorPreco = escapar(precoTexto(item));
+    else {
+      const sal = textoSalario(item.preco);
+      valorPreco = `${escapar(precoTexto(item))}${sal ? `<small>${sal}</small>` : ""}`;
+    }
+    const caixas = [
+      ["Preço", valorPreco],
+      item.precoGeral !== null && item.precoGeral !== item.preco ? ["Preço geral", `<span class="riscado">T$ ${formatoPreco.format(item.precoGeral)}</span><small>fora de ${escapar(estado.reino?.nome || "")}</small>`] : null,
+      ["Peso", item.peso_kg !== null && item.peso_kg !== undefined ? `${formatoPeso.format(item.peso_kg)} kg` : "—"],
+      item.fonte ? ["Fonte", escapar(item.fonte)] : null,
+    ].filter(Boolean).map(([r, v]) => `<div class="caixa"><div class="r">${r}</div><div class="v">${v}</div></div>`).join("");
+
+    const paragrafos = (t) => t.split(/\n+/).map((p) => `<p>${destacar(p, termos)}</p>`).join("");
+    const secoes = [];
+    if (item.notaReino) secoes.push(`<section class="secao"><h3>Em ${escapar(estado.reino.nome)}</h3><p class="nota-reino">${destacar(item.notaReino, termos)}</p></section>`);
+    if (item.ataque) secoes.push(`<section class="secao"><h3>Ataque</h3><div class="ataque">${escapar(item.ataque)}</div></section>`);
+    secoes.push(`<section class="secao"><h3>Descrição</h3>${item.descricao ? paragrafos(item.descricao) : '<p class="pendente">Descrição ainda não cadastrada.</p>'}</section>`);
+    if (item.propriedades) secoes.push(`<section class="secao"><h3>Propriedades</h3>${paragrafos(item.propriedades)}</section>`);
+
+    $("ficha").innerHTML = `
+      <button type="button" class="voltar" data-acao="voltar">← Voltar para a lista</button>
+      <header class="ficha-topo"><h2>${escapar(item.nome)}</h2><p class="ficha-linha-sub">${escapar(sub)}</p></header>
+      <div class="ficha-corpo"><div class="tags">${tags}</div><div class="caixas">${caixas}</div>${secoes.join("")}</div>`;
+  }
+
+  function selecionar(id, { rolar = false, abrirNoCelular = false } = {}) {
+    estado.selecionado = id;
+    marcarSelecionado();
+    renderFicha();
+    $("ficha").scrollTop = 0;
+    if (rolar) $(`linha-${id}`)?.scrollIntoView({ block: "nearest" });
+    if (abrirNoCelular && matchMedia("(max-width: 760px)").matches) document.body.classList.add("ficha-aberta");
   }
 
   // ---------- Sugestões da busca ----------
@@ -241,16 +299,11 @@
   }
 
   function escolherSugestao(id) {
-    const item = estado.vista.find((i) => i.id === id);
-    if (!item) return;
-    estado.busca = item.nome;
-    $("busca").value = item.nome;
     estado.sugestaoAtiva = -1;
     $("sugestoes").hidden = true;
     $("busca").setAttribute("aria-expanded", "false");
-    render();
-    const el = $(`item-${id}`);
-    if (el) { el.scrollIntoView({ block: "center", behavior: "smooth" }); el.classList.add("pulsar"); }
+    if (!estado.visiveis.some((i) => i.id === id)) { estado.busca = $("busca").value = ""; render(); }
+    selecionar(id, { rolar: true, abrirNoCelular: true });
   }
 
   // ---------- Seletor de categorias ----------
@@ -264,7 +317,7 @@
       opcao(null, "Todas as categorias", estado.itens.length) +
       estado.categorias.map((c) => opcao(c.id, c.nome, contagem.get(c.id) || 0)).join("");
     const atual = estado.categorias.find((c) => c.id === estado.categoria);
-    $("categoria-atual").textContent = atual ? atual.nome : "Todas";
+    $("categoria-atual").textContent = atual ? atual.nome : "Todas as categorias";
   }
 
   function abrirPainel(abrir) {
@@ -329,7 +382,7 @@
     try {
       const [categorias, itens, reinos, regionais] = await Promise.all([
         buscar("categorias?select=id,nome,ordem&order=ordem"),
-        buscar("itens?select=id,categoria_id,nome,preco,unidade,esgotado,descricao,ordem&order=ordem"),
+        buscar("itens?select=id,categoria_id,nome,preco,unidade,esgotado,descricao,ordem,tags,peso_kg,fonte,ataque,propriedades&order=ordem"),
         buscar("reinos?select=id,nome,ordem,descricao&order=ordem"),
         buscar("precos_regionais?select=item_id,reino_id,status,preco,palpite,nota"),
       ]);
@@ -340,9 +393,10 @@
       estado.itens = itens.map((i) => {
         const categoria = nomes.get(i.categoria_id) || "";
         const nome = normalizar(i.nome);
-        const resto = normalizar(`${categoria} ${i.descricao || ""}`);
+        const resto = normalizar(`${categoria} ${(i.tags || []).join(" ")} ${i.descricao || ""} ${i.propriedades || ""}`);
         return {
           ...i, categoria, preco: i.preco === null ? null : Number(i.preco),
+          peso_kg: i.peso_kg === null || i.peso_kg === undefined ? null : Number(i.peso_kg), tags: i.tags || [],
           _nome: nome, _resto: resto,
           _palavrasNome: nome.split(/[^a-z0-9]+/).filter(Boolean),
           _palavrasResto: resto.split(/[^a-z0-9]+/).filter(Boolean),
@@ -418,7 +472,7 @@
 
   // Remover um filtro ativo clicando na etiqueta.
   $("ativos").addEventListener("click", (e) => {
-    const tag = e.target.closest(".tag");
+    const tag = e.target.closest(".tag-filtro");
     if (!tag) return;
     const limparDaBusca = (re) => { estado.busca = $("busca").value = normalizar(estado.busca).replace(re, " ").replace(/\s+/g, " ").trim(); };
     if (tag.dataset.tipo === "categoria") escolherCategoria(null);
@@ -432,6 +486,21 @@
       limparDaBusca(/\besgotad\w*|\b(?:disponiv\w*|em estoque)/g);
     }
     render();
+  });
+
+  $("lista").addEventListener("click", (e) => {
+    const linha = e.target.closest(".linha");
+    if (linha) selecionar(Number(linha.dataset.id), { abrirNoCelular: true });
+  });
+  $("lista").addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+    e.preventDefault();
+    const i = estado.visiveis.findIndex((x) => x.id === estado.selecionado);
+    const prox = estado.visiveis[Math.max(0, Math.min(estado.visiveis.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)))];
+    if (prox) selecionar(prox.id, { rolar: true });
+  });
+  $("ficha").addEventListener("click", (e) => {
+    if (e.target.closest('[data-acao="voltar"]')) document.body.classList.remove("ficha-aberta");
   });
 
   // Atalho "/" para focar a busca.

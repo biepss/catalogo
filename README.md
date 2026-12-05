@@ -9,6 +9,12 @@ Os dados ficam no projeto Supabase **Catalogo**.
 - O navegador lê as tabelas `categorias` e `itens` direto da API do Supabase com a chave publicável.
 - O banco só aceita leitura pública (RLS + `grant select`). Ninguém consegue alterar preços pelo site.
 
+## Ficha do item
+
+A lista fica à esquerda e a ficha do item selecionado à direita (no celular, a ficha abre em tela cheia).
+A ficha usa as colunas opcionais de `itens`: `descricao`, `tags`, `peso_kg`, `fonte`, `ataque` e `propriedades`.
+Só aparece o que estiver preenchido.
+
 ## Reinos
 
 O site tem uma aba por reino (Astapor e Valkarya). A tabela `precos_regionais` guarda só o que muda em cada reino
