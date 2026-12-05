@@ -47,8 +47,8 @@ sql.append(
 
 REINOS = [
     ("Astapor", "Sequestros e sacrifícios de bruxas atingem pessoas e gado: derivados de gado, mão de obra e transporte por terra estão mais caros. "
-     "Metal civil está escasso. Munições de dirigíveis, cápsulas, raios de energia e barcos estão bloqueados para venda até a demanda do governo ser suprida."),
-    ("Valkarya", "A rainha bancou o abastecimento do próprio bolso: os preços se mantêm, não há escassez de metal civil e nada esgotou por falta de abastecimento (só faltam os itens sem exportador, que também faltam em Astapor). "
+     "Metal civil está escasso, mas as armas são subsidiadas pelo governo. Munições de dirigíveis, cápsulas, raios de energia e barcos estão bloqueados para venda até a demanda do governo ser suprida."),
+    ("Valkarya", "A rainha bancou o abastecimento do próprio bolso: os preços se mantêm, não há escassez de metal civil (nem subsídio às armas, que custam o preço de mercado) e nada esgotou por falta de abastecimento (só faltam os itens sem exportador, que também faltam em Astapor). "
      "Ainda assim, é questão de tempo."),
 ]
 sql.append("insert into public.reinos (nome, ordem, descricao) values")
