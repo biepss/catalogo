@@ -1,0 +1,59 @@
+name: Atualizar banco (Supabase)
+
+# A cada push na master que mexe nos dados ou nas migrations, aplica as migrations
+# novas e roda o seed no projeto Supabase "Catalogo". Também pode ser rodado à mão
+# em Actions → "Atualizar banco (Supabase)" → Run workflow.
+on:
+  push:
+    branches: [master]
+    paths:
+      - "supabase/**"
+      - "dados/**"
+      - "scripts/**"
+      - ".github/workflows/banco.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: banco
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Conferir o segredo
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then
+            echo "::error::Falta o segredo SUPABASE_DB_URL (Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+
+      - name: Instalar o cliente do Postgres
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client
+
+      - name: Gerar o seed a partir dos arquivos de dados
+        run: python3 scripts/gerar_seed.py
+
+      - name: Aplicar migrations novas
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: bash scripts/aplicar_migrations.sh
+
+      - name: Rodar o seed
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f supabase/seed.sql
+
+      - name: Conferir contagens
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -c "
+            select (select count(*) from public.itens) as itens,
+                   (select count(*) from public.categorias) as categorias,
+                   (select count(*) from public.precos_regionais) as precos_regionais,
+                   (select count(*) from public.itens where esgotado) as esgotados;"

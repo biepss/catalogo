@@ -36,13 +36,12 @@ Os dados ficam em `dados/precos_regionais.tsv` e entram no mesmo `seed.sql`.
 
 ## Editar preços
 
-Por enquanto, pelo painel do Supabase (Table Editor → `itens`).
+Edite `dados/catalogo.tsv` ou `dados/precos_regionais.tsv` (separados por tabulação; use `Esgotado` na coluna de preço
+quando for o caso) e faça commit na `master`. A Action **Atualizar banco (Supabase)** roda sozinha: aplica as migrations
+novas de `supabase/migrations/` e roda o seed, que é idempotente (pode rodar quantas vezes quiser).
 
-Para recriar o catálogo do zero a partir do arquivo:
-
-1. Edite `dados/catalogo.tsv` (separado por tabulação; use `Esgotado` na coluna de preço quando for o caso; quebras de linha nas descrições são escritas como `\n`).
-2. Rode `python3 scripts/gerar_seed.py` para gerar `supabase/seed.sql`.
-3. Rode o `seed.sql` no SQL Editor do Supabase. Ele atualiza os itens que já existem pelo nome.
+Ela precisa do segredo `SUPABASE_DB_URL` no repositório (Settings → Secrets and variables → Actions), com a connection
+string do **Session pooler** do projeto Catalogo e a senha do banco no lugar de `[YOUR-PASSWORD]`.
 
 ## Rodar localmente
 
