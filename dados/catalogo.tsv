@@ -1,0 +1,255 @@
+categoria	nome	preco	unidade	descricao
+Armas e munições	Adaga	2		
+Armas e munições	Espada curta	10		
+Armas e munições	Foice	3		
+Armas e munições	Clava	0,2		
+Armas e munições	Lança	2		
+Armas e munições	Maça	10		
+Armas e munições	Bordão	0,3		
+Armas e munições	Pique	2		
+Armas e munições	Tacape	0,5		
+Armas e munições	Azagaia	1		
+Armas e munições	Besta leve	35		
+Armas e munições	Virotes (20)	1,5		
+Armas e munições	Funda	0,5		
+Armas e munições	Pedras (20)	0,1		
+Armas e munições	Arco curto	25		
+Armas e munições	Flechas (20)	1		
+Armas e munições	Machadinha	5		
+Armas e munições	Cimitarra	15		
+Armas e munições	Espada longa	15		
+Armas e munições	Florete	18		
+Armas e munições	Machado de batalha	10		
+Armas e munições	Mangual	8		
+Armas e munições	Martelo de guerra	12		
+Armas e munições	Picareta	8		
+Armas e munições	Tridente	15		
+Armas e munições	Alabarda	12		
+Armas e munições	Alfange	75		
+Armas e munições	Gadanho	18		
+Armas e munições	Lança montada	10		
+Armas e munições	Machado de guerra	20		
+Armas e munições	Marreta	12		
+Armas e munições	Montante	50		
+Armas e munições	Arco longo	35		
+Armas e munições	Besta pesada	50		
+Armas e munições	Chicote	10		
+Armas e munições	Espada bastarda	30		
+Armas e munições	Katana	30		
+Armas e munições	Machado anão	30		
+Armas e munições	Corrente de espinhos	25		
+Armas e munições	Machado táurico	50		
+Armas e munições	Rede	3		
+Armas e munições	Pistola	40		
+Armas e munições	Balas (20)	2		
+Armas e munições	Mosquete	60		
+Armaduras e escudos	Armadura acolchoada	5		
+Armaduras e escudos	Armadura de couro	20		
+Armaduras e escudos	Couro batido	35		
+Armaduras e escudos	Gibão de peles	25		
+Armaduras e escudos	Brunea	50		
+Armaduras e escudos	Cota de malha	150		
+Armaduras e escudos	Escudo	15		
+Equipamentos de aventura	Água benta	0,2		
+Equipamentos de aventura	Algemas	7		
+Equipamentos de aventura	Algibeira	3		
+Equipamentos de aventura	Corda	0,3	metro	
+Equipamentos de aventura	Espelho	10		
+Equipamentos de aventura	Mochila de aventureiro	8		
+Equipamentos de aventura	Pé de cabra	5		
+Equipamentos de aventura	Pederneira / Caixa de fogo (20 usos)	0,5		
+Equipamentos de aventura	Pergaminho (folha)	0,6		
+Equipamentos de aventura	Ração de viagem	0,7		Registro diferente da "Ração de viagem (por dia)" da Alimentação, que custa T$ 0,2. Os dois são mantidos separados.
+Equipamentos de aventura	Saco de dormir	3		
+Equipamentos de aventura	Tinta	20		
+Equipamentos de aventura	Tocha	0,4		
+Ferramentas e instrumentos	Alaúde élfico	150		
+Ferramentas e instrumentos	Coleção de livros	100		
+Ferramentas e instrumentos	Equipamento de viagem	10		
+Ferramentas e instrumentos	Estojo de disfarces	25		
+Ferramentas e instrumentos	Flauta mística	75		
+Ferramentas e instrumentos	Gazua	10		
+Ferramentas e instrumentos	Instrumentos de ofício	30		
+Ferramentas e instrumentos	Instrumento musical	20		
+Ferramentas e instrumentos	Luneta	75		
+Ferramentas e instrumentos	Maleta de medicamentos	30		
+Ferramentas e instrumentos	Tambor das profundezas	60		
+Ferramentas e instrumentos	Sela	20		
+Vestuário e acessórios	Andrajos de aldeão	0,5		
+Vestuário e acessórios	Bandana	3		
+Vestuário e acessórios	Botas reforçadas	12		
+Vestuário e acessórios	Camisa bufante	15		
+Vestuário e acessórios	Capa esvoaçante	15		
+Vestuário e acessórios	Capa pesada	10		
+Vestuário e acessórios	Casaco longo	12		
+Vestuário e acessórios	Chapéu arcano	50		
+Vestuário e acessórios	Enfeite de elmo	5		
+Vestuário e acessórios	Farrapos de ermitão	0,5		
+Vestuário e acessórios	Gorro de ervas	60		
+Vestuário e acessórios	Luva de pelica	3		
+Vestuário e acessórios	Manopla	10		
+Vestuário e acessórios	Manto camuflado	10		
+Vestuário e acessórios	Manto eclesiástico	15		
+Vestuário e acessórios	Robe místico	40		
+Vestuário e acessórios	Sapatos de camurça	5		
+Vestuário e acessórios	Tabardo	8		
+Vestuário e acessórios	Traje da corte	1000		
+Vestuário e acessórios	Traje de viajante	20		
+Vestuário e acessórios	Veste de seda	25		
+Esotéricos	Bolsa de pó	250		
+Esotéricos	Cajado arcano	850		
+Esotéricos	Cetro elemental	650		
+Esotéricos	Luva de ferro	125		
+Esotéricos	Medalhão de prata	650		
+Esotéricos	Orbe cristalino	650		
+Esotéricos	Tomo hermético	1250		
+Esotéricos	Varinha arcana	100		
+Catalisadores alquímicos	Baga-de-fogo	30		
+Catalisadores alquímicos	Cristal reflexivo	30		
+Catalisadores alquímicos	Dente-de-dragão	45		
+Catalisadores alquímicos	Corrosivo mineral	150		
+Catalisadores alquímicos	Elo de Ferro	30		
+Catalisadores alquímicos	Essência abissal	150		
+Catalisadores alquímicos	Essência fantasmal	30		
+Catalisadores alquímicos	Extrato de noz	60		
+Catalisadores alquímicos	Favo de mel	30		
+Catalisadores alquímicos	Fitilho consagrado	30		
+Catalisadores alquímicos	Flor de orlyn	30		
+Catalisadores alquímicos	Frasco de Amônia	15		
+Catalisadores alquímicos	Frasco de luz	30		
+Catalisadores alquímicos	Gelo extremo	150		
+Catalisadores alquímicos	Gengibre amargo	60		
+Catalisadores alquímicos	Lantejoula	30		
+Catalisadores alquímicos	Líquen lilás	30		
+Catalisadores alquímicos	Musgo púrpura	45		
+Catalisadores alquímicos	Noz saltadora	90		
+Catalisadores alquímicos	Ossos de monstro	45		
+Catalisadores alquímicos	Pedaço de língua	30		
+Catalisadores alquímicos	Pena de anjo	30		
+Catalisadores alquímicos	Pedra de sombras	30		
+Catalisadores alquímicos	Pena de Thyatis (flor)	30		
+Catalisadores alquímicos	Pernas de sapo	60		
+Catalisadores alquímicos	Pluma de algodão	60		
+Catalisadores alquímicos	Pó de cristal	30		
+Catalisadores alquímicos	Pó de giz	30		
+Catalisadores alquímicos	Presa de Hunnin	45		
+Catalisadores alquímicos	Raio cristalizado	150		
+Catalisadores alquímicos	Ramo verdejante	45		
+Catalisadores alquímicos	Saco de sal	45		
+Catalisadores alquímicos	Seixo de âmbar	30		
+Catalisadores alquímicos	Terra de cemitério	30		
+Catalisadores alquímicos	Vela eclesiástica	60		
+Venenos	Arictina	30		
+Venenos	Beijo do ocaso	1000		
+Venenos	Beladona	1500		
+Venenos	Bolor hemorrágico	60		
+Venenos	Bruma sonolenta	150		
+Venenos	Cicuta	60		
+Venenos	Essência de sombra	100		
+Venenos	Esporos de cogumelo	75		
+Venenos	Fogo líquido	600		
+Venenos	Fumaça onírica	150		
+Venenos	Gás moroso	60		
+Venenos	Morte Branca	Esgotado		
+Venenos	Névoa tóxica	100		
+Venenos	Peçonha comum	15		
+Venenos	Peçonha concentrada	100		
+Venenos	Peçonha Flamejante	Esgotado		
+Venenos	Peçonha irritante	10		
+Venenos	Peçonha potente	200		
+Venenos	Riso de Nimb	150		
+Venenos	Seiva necrótica	150		
+Venenos	Valeriana	50		
+Venenos	Vapor púrpura	150		
+Venenos	Veneno batráquio	60		
+Preparados alquímicos, cosméticos e medicamentos	Ácido	10		
+Preparados alquímicos, cosméticos e medicamentos	Ácido concentrado	60		
+Preparados alquímicos, cosméticos e medicamentos	Analgésico	60		
+Preparados alquímicos, cosméticos e medicamentos	Antídoto	50		
+Preparados alquímicos, cosméticos e medicamentos	Bálsamo restaurador	10		
+Preparados alquímicos, cosméticos e medicamentos	Bálsamo de drogadora	60		
+Preparados alquímicos, cosméticos e medicamentos	Bálsamo potente	120		
+Preparados alquímicos, cosméticos e medicamentos	Bomba	50		
+Preparados alquímicos, cosméticos e medicamentos	Bomba de fumaça	15		
+Preparados alquímicos, cosméticos e medicamentos	Bomba de tinta	35		
+Preparados alquímicos, cosméticos e medicamentos	Cosmético	30		
+Preparados alquímicos, cosméticos e medicamentos	Cosmético Feérico	150		
+Preparados alquímicos, cosméticos e medicamentos	Desengripante Ósseo	0,6		
+Preparados alquímicos, cosméticos e medicamentos	Desescamidificador	30		
+Preparados alquímicos, cosméticos e medicamentos	Elixir do amor	150		
+Preparados alquímicos, cosméticos e medicamentos	Elixir quimérico	15		
+Preparados alquímicos, cosméticos e medicamentos	Essência de mana	50		
+Preparados alquímicos, cosméticos e medicamentos	Essência de mana aguada	30		
+Preparados alquímicos, cosméticos e medicamentos	Essência de mana concentrada	90		
+Preparados alquímicos, cosméticos e medicamentos	Essência de mana pura	150		
+Preparados alquímicos, cosméticos e medicamentos	Estalinho Gury	40		
+Preparados alquímicos, cosméticos e medicamentos	Éter elemental	60		Preço regional: em Valkarya, T$ 30. Nos outros mercados, T$ 60.
+Preparados alquímicos, cosméticos e medicamentos	Extrato de gelo eterno	Esgotado		
+Preparados alquímicos, cosméticos e medicamentos	Extrato de oxxdon	180		Esgotado em Astapor. Nos outros mercados, a cotação registrada é T$ 180.
+Preparados alquímicos, cosméticos e medicamentos	Fígado de Lagarto-trovão	Esgotado		
+Preparados alquímicos, cosméticos e medicamentos	Fogo alquímico	15		
+Preparados alquímicos, cosméticos e medicamentos	Frasco abissal	300		Cotação registrada em Tauron. Ainda não confirmada nas outras regiões.
+Preparados alquímicos, cosméticos e medicamentos	Granada redentora	200		
+Preparados alquímicos, cosméticos e medicamentos	Incenso	2		
+Preparados alquímicos, cosméticos e medicamentos	Incenso místico	100		
+Preparados alquímicos, cosméticos e medicamentos	Isca putrefata	60		
+Preparados alquímicos, cosméticos e medicamentos	Lágrima pétrea	30		
+Preparados alquímicos, cosméticos e medicamentos	Licor de ervas	60		
+Preparados alquímicos, cosméticos e medicamentos	Lubrificante de Ouvido	0,3		
+Preparados alquímicos, cosméticos e medicamentos	Lucidílico	10		
+Preparados alquímicos, cosméticos e medicamentos	Óleo de baleia	30		
+Preparados alquímicos, cosméticos e medicamentos	Óleo de besouro	50		
+Preparados alquímicos, cosméticos e medicamentos	Panaceia para Todos os Males	10		
+Preparados alquímicos, cosméticos e medicamentos	Perfume purpúrea	30		Preço regional: em Valkarya, T$ 8. Cotação padrão: T$ 30.
+Preparados alquímicos, cosméticos e medicamentos	Pó azul	50		
+Preparados alquímicos, cosméticos e medicamentos	Pó de cinza	5		
+Preparados alquímicos, cosméticos e medicamentos	Pó do aparecimento	30		
+Preparados alquímicos, cosméticos e medicamentos	Pó do desaparecimento	30		
+Preparados alquímicos, cosméticos e medicamentos	Poção da Coragem	Esgotado		
+Preparados alquímicos, cosméticos e medicamentos	Primer Defesa Blindada	5		
+Preparados alquímicos, cosméticos e medicamentos	Saliva Ácida	Esgotado		
+Preparados alquímicos, cosméticos e medicamentos	Santa granada de mão	160		
+Preparados alquímicos, cosméticos e medicamentos	Seiva Rubra	Esgotado		
+Preparados alquímicos, cosméticos e medicamentos	Semente Rubra	500		T$ 500 com vendedores específicos. Há uma anotação de T$ 300 com outros vendedores, que ainda precisa de confirmação.
+Preparados alquímicos, cosméticos e medicamentos	Soro rochoso	60		
+Preparados alquímicos, cosméticos e medicamentos	Soro rubro	50		
+Preparados alquímicos, cosméticos e medicamentos	Substrato de mana	90		
+Preparados alquímicos, cosméticos e medicamentos	Tônico Revigorante	20		Há uma segunda cotação de T$ 60 para um item com o mesmo nome. A diferença ainda não foi esclarecida.
+Preparados alquímicos, cosméticos e medicamentos	Escama Companheira	Esgotado		
+Preparados alquímicos, cosméticos e medicamentos	Vitória Líquida	Esgotado		
+Preparados alquímicos, cosméticos e medicamentos	Tinta de acquarella	Esgotado		
+Preparados alquímicos, cosméticos e medicamentos	Turlin	25		
+Alimentação	Batata valkariana	0,3		
+Alimentação	Gorad quente	0,3		
+Alimentação	Macarrão de Yuvalin	0,3		
+Alimentação	Prato do aventureiro	0,2		
+Alimentação	Ração de viagem (por dia)	0,2		Registro diferente da "Ração de viagem" dos Equipamentos de aventura, que custa T$ 0,7. Os dois são mantidos separados.
+Alimentação	Refeição comum	0,1		
+Alimentação	Sopa de peixe	0,2		
+Alimentação	Bebida comum	0,1		
+Alimentação	Ração diária	0,5		
+Animais e acessórios	Alforje	10		
+Animais e acessórios	Cão de caça	100		
+Animais e acessórios	Cavalo	60		
+Animais e acessórios	Cavalo de guerra	300		
+Animais e acessórios	Estábulo (por dia)	0,1		
+Animais e acessórios	Pônei	10		
+Animais e acessórios	Pônei de guerra	25		
+Animais e acessórios	Trobo	50		
+Veículos	Balão goblin	200		
+Veículos	Carroça	100		
+Veículos	Carruagem	400		
+Veículos	Canoa	40		
+Veículos	Veleiro	7500		
+Serviços	Estadia comum (noite)	0,1		
+Serviços	Estadia confortável (noite)	0,5		
+Serviços	Estadia luxuosa (noite)	2		
+Serviços	Condução terrestre (km)	0,2		
+Serviços	Condução marítima (km)	0,1		
+Serviços	Condução aérea (km)	5		
+Serviços	Curandeiro	2		
+Serviços	Magia de 1º círculo	2		
+Serviços	Magia de 2º círculo	15		
+Serviços	Magia de 3º círculo	50		
+Serviços	Mensageiro (km)	0,2		
+Outros itens	Venda para os olhos	0,3		Faixa de tecido que cobre os olhos, vendida por unidade. Não é atadura nem curativo médico.

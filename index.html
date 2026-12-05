@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de La Magie</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <h1>Catálogo de La Magie</h1>
+      <p class="sub">Preços em T$ (Tibar). Salário médio: T$ 30 por mês. Custo de vida: T$ 25 por mês.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="filtros" aria-label="Filtros">
+      <input id="busca" type="search" placeholder="Buscar item, categoria ou região…" autocomplete="off" aria-label="Buscar">
+      <div class="linha-filtros">
+        <select id="ordenar" aria-label="Ordenar">
+          <option value="catalogo">Ordem do catálogo</option>
+          <option value="nome">Nome (A–Z)</option>
+          <option value="preco-asc">Preço (menor primeiro)</option>
+          <option value="preco-desc">Preço (maior primeiro)</option>
+        </select>
+        <label class="check"><input id="esconder-esgotados" type="checkbox"> Esconder esgotados</label>
+      </div>
+      <div id="categorias" class="chips" role="group" aria-label="Categorias"></div>
+    </section>
+
+    <p id="resumo" class="resumo" aria-live="polite">Carregando catálogo…</p>
+    <div id="lista"></div>
+  </main>
+
+  <footer class="rodape">
+    O preço principal fica na coluna de preço; diferenças regionais aparecem na descrição do item.
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
