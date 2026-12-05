@@ -594,8 +594,8 @@ on conflict (categoria_id, nome) do update set preco = excluded.preco, unidade =
   peso_kg = excluded.peso_kg, fonte = excluded.fonte, palpite = excluded.palpite,
   justificativa = excluded.justificativa, duvida = excluded.duvida;
 insert into public.reinos (nome, ordem, descricao) values
-  ('Astapor', 1, 'Sequestros e sacrifícios de bruxas atingem pessoas e gado: derivados de gado, mão de obra e transporte por terra estão mais caros. Munições de dirigíveis, cápsulas, raios de energia e barcos estão bloqueados para venda até a demanda do governo ser suprida.'),
-  ('Valkarya', 2, 'A rainha bancou o abastecimento do próprio bolso: os preços se mantêm e nada esgotou por falta de abastecimento (só faltam os itens sem exportador, que também faltam em Astapor). Ainda assim, é questão de tempo.')
+  ('Astapor', 1, 'Sequestros e sacrifícios de bruxas atingem pessoas e gado: derivados de gado, mão de obra e transporte por terra estão mais caros. Metal civil está escasso. Munições de dirigíveis, cápsulas, raios de energia e barcos estão bloqueados para venda até a demanda do governo ser suprida.'),
+  ('Valkarya', 2, 'A rainha bancou o abastecimento do próprio bolso: os preços se mantêm, não há escassez de metal civil e nada esgotou por falta de abastecimento (só faltam os itens sem exportador, que também faltam em Astapor). Ainda assim, é questão de tempo.')
 on conflict (nome) do update set ordem = excluded.ordem, descricao = excluded.descricao;
 delete from public.precos_regionais;
 insert into public.precos_regionais (item_id, reino_id, status, preco, palpite, nota)
@@ -658,7 +658,37 @@ from (values
   ('Astapor', 'Serviços', 'Mercenário: parceiro veterano (por cena)', 'disponivel', 20, true, 'Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.'),
   ('Astapor', 'Serviços', 'Trabalhador braçal (diária)', 'disponivel', 0.9, true, 'Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.'),
   ('Astapor', 'Serviços', 'Trabalhador qualificado (diária)', 'disponivel', 1.5, true, 'Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.'),
-  ('Astapor', 'Veículos', 'Veleiro', 'esgotado', null, false, 'Barcos e navios estão bloqueados para venda até a demanda do governo ser suprida.')
+  ('Astapor', 'Veículos', 'Veleiro', 'esgotado', null, false, 'Barcos e navios estão bloqueados para venda até a demanda do governo ser suprida.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Arpéu', 'disponivel', 5, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Estrepes (bolsa para 3m)', 'disponivel', 5, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Lampião', 'disponivel', 7.5, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Lampião de foco', 'disponivel', 15, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Mecanismo de mola', 'disponivel', 25, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Cadeado', 'disponivel', 5.5, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Corrente (3 m)', 'disponivel', 7, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Esferas de metal (bolsa)', 'disponivel', 2, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Sino', 'disponivel', 1.5, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Armas e munições', 'Balas de funda (20)', 'disponivel', 0.2, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Vestuário e acessórios', 'Elmo pesado', 'disponivel', 120, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Vestuário e acessórios', 'Máscara de soldador', 'disponivel', 30, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Animais e acessórios', 'Estribos', 'disponivel', 50, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Gazua', 'disponivel', 7, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Kit de ladrão', 'disponivel', 16, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Kit de escalada', 'disponivel', 20, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Instrumentos de ofício', 'disponivel', 40, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Equipamento de viagem', 'disponivel', 13, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Balança de mercador', 'disponivel', 40, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Astrolábio', 'disponivel', 120, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Bússola', 'disponivel', 48, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Estetoscópio', 'disponivel', 56, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Lupa', 'disponivel', 40, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Ferramentas e instrumentos', 'Sinete', 'disponivel', 12, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Pá', 'disponivel', 7, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Pé de cabra', 'disponivel', 7, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Armadilha de caça', 'disponivel', 11, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Espelho cirúrgico', 'disponivel', 19, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Armação para mochila', 'disponivel', 20, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.'),
+  ('Valkarya', 'Equipamentos de aventura', 'Roldana e polias', 'disponivel', 5, true, 'Sem o adicional de escassez de metal civil, que só vale em Astapor.')
 ) as v(reino, categoria, nome, status, preco, palpite, nota)
 join public.reinos r on r.nome = v.reino
 join public.categorias c on c.nome = v.categoria
