@@ -40,7 +40,7 @@ Por enquanto, pelo painel do Supabase (Table Editor → `itens`).
 
 Para recriar o catálogo do zero a partir do arquivo:
 
-1. Edite `dados/catalogo.tsv` (separado por tabulação; use `Esgotado` na coluna de preço quando for o caso).
+1. Edite `dados/catalogo.tsv` (separado por tabulação; use `Esgotado` na coluna de preço quando for o caso; quebras de linha nas descrições são escritas como `\n`).
 2. Rode `python3 scripts/gerar_seed.py` para gerar `supabase/seed.sql`.
 3. Rode o `seed.sql` no SQL Editor do Supabase. Ele atualiza os itens que já existem pelo nome.
 

@@ -16,7 +16,7 @@ def q(texto):
 categorias = list(dict.fromkeys(l["categoria"] for l in linhas))
 sql = ["-- Gerado por scripts/gerar_seed.py. Edite dados/catalogo.tsv e rode o script de novo.", "begin;"]
 sql.append("insert into public.categorias (nome, ordem) values")
-sql.append(",\n".join(f"  ({q(c)}, {i + 1})" for i, c in enumerate(categorias)))
+sql.append(",\n".join(f"  ({q(c)}, {(i + 1) * 10})" for i, c in enumerate(categorias)))
 sql.append("on conflict (nome) do update set ordem = excluded.ordem;")
 
 valores = []
@@ -25,21 +25,28 @@ for i, l in enumerate(linhas):
     preco = "null" if esgotado else l["preco"].replace(",", ".")
     if not esgotado:
         assert float(preco) >= 0.1, l
+    texto = lambda c: q(l.get(c, "").replace("\\n", "\n"))
+    tags = [t.strip() for t in l.get("tags", "").split(",") if t.strip()]
+    tags_sql = "array[" + ", ".join(q(t) for t in tags) + "]::text[]" if tags else "'{}'::text[]"
+    peso = l.get("peso_kg", "").replace(",", ".") or "null"
     valores.append(
         f"  ({q(l['categoria'])}, {q(l['nome'])}, {preco}, {q(l['unidade'])}, "
-        f"{'true' if esgotado else 'false'}, {q(l['descricao'])}, {i + 1})"
+        f"{'true' if esgotado else 'false'}, {texto('descricao')}, {i + 1}, {tags_sql}, {peso}, "
+        f"{texto('fonte')}, {'true' if l.get('palpite') == 'sim' else 'false'}, {texto('justificativa')}, {texto('duvida')})"
     )
 sql.append(
-    "insert into public.itens (categoria_id, nome, preco, unidade, esgotado, descricao, ordem)\n"
-    "select c.id, v.nome, v.preco, v.unidade, v.esgotado, v.descricao, v.ordem\n"
-    "from (values\n" + ",\n".join(valores) + "\n) as v(categoria, nome, preco, unidade, esgotado, descricao, ordem)\n"
+    "insert into public.itens (categoria_id, nome, preco, unidade, esgotado, descricao, ordem, tags, peso_kg, fonte, palpite, justificativa, duvida)\n"
+    "select c.id, v.nome, v.preco::numeric, v.unidade, v.esgotado, v.descricao, v.ordem, v.tags, v.peso_kg::numeric, v.fonte, v.palpite, v.justificativa, v.duvida\n"
+    "from (values\n" + ",\n".join(valores) + "\n) as v(categoria, nome, preco, unidade, esgotado, descricao, ordem, tags, peso_kg, fonte, palpite, justificativa, duvida)\n"
     "join public.categorias c on c.nome = v.categoria\n"
     "on conflict (categoria_id, nome) do update set preco = excluded.preco, unidade = excluded.unidade,\n"
-    "  esgotado = excluded.esgotado, descricao = excluded.descricao, ordem = excluded.ordem;"
+    "  esgotado = excluded.esgotado, descricao = excluded.descricao, ordem = excluded.ordem, tags = excluded.tags,\n"
+    "  peso_kg = excluded.peso_kg, fonte = excluded.fonte, palpite = excluded.palpite,\n"
+    "  justificativa = excluded.justificativa, duvida = excluded.duvida;"
 )
 
 REINOS = [
-    ("Astapor", "Sequestros e sacrifícios de bruxas atingem pessoas e gado: derivados de gado estão mais caros. "
+    ("Astapor", "Sequestros e sacrifícios de bruxas atingem pessoas e gado: derivados de gado, mão de obra e transporte por terra estão mais caros. "
      "Munições de dirigíveis, cápsulas, raios de energia e barcos estão bloqueados para venda até a demanda do governo ser suprida."),
     ("Valkarya", "A rainha bancou o abastecimento do próprio bolso: os preços se mantêm e nada esgotou por falta de abastecimento (só faltam os itens sem exportador, que também faltam em Astapor). "
      "Ainda assim, é questão de tempo."),
@@ -56,6 +63,7 @@ for r in regionais:
     preco = r["preco"].replace(",", ".") or "null"
     vals.append(f"  ({q(r['reino'])}, {q(r['categoria'])}, {q(r['nome'])}, {q(r['status'])}, {preco}, "
                 f"{'true' if r['palpite'] == 'sim' else 'false'}, {q(r['nota'])})")
+sql.append("delete from public.precos_regionais;")
 sql.append(
     "insert into public.precos_regionais (item_id, reino_id, status, preco, palpite, nota)\n"
     "select i.id, r.id, v.status, v.preco::numeric, v.palpite, v.nota\n"
