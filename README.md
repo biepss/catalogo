@@ -1,0 +1,39 @@
+# Catálogo de La Magie
+
+Site de consulta dos preços do cenário de RPG **La Magie** (moeda T$, Tibar).
+Os dados ficam no projeto Supabase **Catalogo**.
+
+## Como funciona
+
+- Site estático: `index.html`, `styles.css`, `app.js` e `config.js`. Não tem build.
+- O navegador lê as tabelas `categorias` e `itens` direto da API do Supabase com a chave publicável.
+- O banco só aceita leitura pública (RLS + `grant select`). Ninguém consegue alterar preços pelo site.
+
+## Regras de dados
+
+- `preco` em T$, com mínimo de T$ 0,1.
+- **Esgotado é um status, não um preço**: item esgotado tem `esgotado = true` e `preco` nulo. O banco recusa qualquer outra combinação.
+- Preço regional fica na `descricao`, nunca como segundo preço.
+- `unidade` é opcional (ex.: Corda, por metro).
+
+## Editar preços
+
+Por enquanto, pelo painel do Supabase (Table Editor → `itens`).
+
+Para recriar o catálogo do zero a partir do arquivo:
+
+1. Edite `dados/catalogo.tsv` (separado por tabulação; use `Esgotado` na coluna de preço quando for o caso).
+2. Rode `python3 scripts/gerar_seed.py` para gerar `supabase/seed.sql`.
+3. Rode o `seed.sql` no SQL Editor do Supabase. Ele atualiza os itens que já existem pelo nome.
+
+## Rodar localmente
+
+```sh
+python3 -m http.server 8000
+```
+
+Depois abra http://localhost:8000.
+
+## Publicar
+
+Qualquer hospedagem estática serve. Com GitHub Pages: Settings → Pages → Deploy from a branch → `master` / raiz.
