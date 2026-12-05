@@ -9,6 +9,12 @@ Os dados ficam no projeto Supabase **Catalogo**.
 - O navegador lê as tabelas `categorias` e `itens` direto da API do Supabase com a chave publicável.
 - O banco só aceita leitura pública (RLS + `grant select`). Ninguém consegue alterar preços pelo site.
 
+## Busca
+
+- Tolera erros de digitação (ex.: `espda longa`), mas só mostra resultados aproximados quando não há nenhum exato.
+- Entende filtros de preço e estado no meio do texto: `<50`, `>100`, `10-60`, `até 5`, `acima de 500`, `esgotado`, `disponível`.
+- Sugestões enquanto digita (setas + Enter), e `/` foca a busca.
+
 ## Regras de dados
 
 - `preco` em T$, com mínimo de T$ 0,1.
