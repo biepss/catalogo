@@ -32,17 +32,19 @@ for i, l in enumerate(linhas):
     valores.append(
         f"  ({q(l['categoria'])}, {q(l['nome'])}, {preco}, {q(l['unidade'])}, "
         f"{'true' if esgotado else 'false'}, {texto('descricao')}, {i + 1}, {tags_sql}, {peso}, "
-        f"{texto('fonte')}, {'true' if l.get('palpite') == 'sim' else 'false'}, {texto('justificativa')}, {texto('duvida')})"
+        f"{texto('fonte')}, {'true' if l.get('palpite') == 'sim' else 'false'}, {texto('justificativa')}, {texto('duvida')}, "
+        f"{texto('ataque')}, {texto('propriedades')})"
     )
 sql.append(
-    "insert into public.itens (categoria_id, nome, preco, unidade, esgotado, descricao, ordem, tags, peso_kg, fonte, palpite, justificativa, duvida)\n"
-    "select c.id, v.nome, v.preco::numeric, v.unidade, v.esgotado, v.descricao, v.ordem, v.tags, v.peso_kg::numeric, v.fonte, v.palpite, v.justificativa, v.duvida\n"
-    "from (values\n" + ",\n".join(valores) + "\n) as v(categoria, nome, preco, unidade, esgotado, descricao, ordem, tags, peso_kg, fonte, palpite, justificativa, duvida)\n"
+    "insert into public.itens (categoria_id, nome, preco, unidade, esgotado, descricao, ordem, tags, peso_kg, fonte, palpite, justificativa, duvida, ataque, propriedades)\n"
+    "select c.id, v.nome, v.preco::numeric, v.unidade, v.esgotado, v.descricao, v.ordem, v.tags, v.peso_kg::numeric, v.fonte, v.palpite, v.justificativa, v.duvida, v.ataque, v.propriedades\n"
+    "from (values\n" + ",\n".join(valores) + "\n) as v(categoria, nome, preco, unidade, esgotado, descricao, ordem, tags, peso_kg, fonte, palpite, justificativa, duvida, ataque, propriedades)\n"
     "join public.categorias c on c.nome = v.categoria\n"
     "on conflict (categoria_id, nome) do update set preco = excluded.preco, unidade = excluded.unidade,\n"
     "  esgotado = excluded.esgotado, descricao = excluded.descricao, ordem = excluded.ordem, tags = excluded.tags,\n"
     "  peso_kg = excluded.peso_kg, fonte = excluded.fonte, palpite = excluded.palpite,\n"
-    "  justificativa = excluded.justificativa, duvida = excluded.duvida;"
+    "  justificativa = excluded.justificativa, duvida = excluded.duvida,\n"
+    "  ataque = excluded.ataque, propriedades = excluded.propriedades;"
 )
 
 REINOS = [

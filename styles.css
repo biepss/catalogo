@@ -160,7 +160,9 @@ mark { background: rgba(216, 185, 138, .3); color: inherit; border-radius: 3px; 
 .secao h3 { font-family: var(--titulo); font-weight: 500; font-size: .95rem; letter-spacing: .08em; text-transform: uppercase; color: var(--vinho); margin: 0 0 10px; }
 .secao p { margin: 0 0 8px; font-size: 1.08rem; line-height: 1.55; max-width: 72ch; }
 .secao .pendente { color: var(--tinta-suave); font-style: italic; font-size: .98rem; }
-.ataque { background: #efe2cb; border: 1px solid #e0caa5; border-radius: 8px; padding: 12px 14px; font-family: var(--sans); font-weight: 700; font-size: 1.05rem; }
+.ataque { background: #efe2cb; border: 1px solid #e0caa5; border-radius: 8px; padding: 12px 14px; font-family: var(--sans); font-weight: 700; font-size: 1.05rem; white-space: pre-line; }
+.propriedades { list-style: none; margin: 0; padding: 0; max-width: 72ch; }
+.propriedades li { font-size: 1.08rem; line-height: 1.5; margin: 0 0 6px; }
 .nota-reino { background: #f6e3cf; border-left: 3px solid var(--vinho); padding: 10px 14px; border-radius: 0 8px 8px 0; }
 .voltar { display: none; }
 

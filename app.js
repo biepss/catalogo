@@ -211,6 +211,16 @@
 
   // ---------- Ficha do item ----------
 
+  // Uma propriedade por linha; o que vem antes dos dois-pontos vira o rótulo em negrito.
+  function propriedadesHtml(texto, termos) {
+    const linhas = texto.split(/\n+/).filter(Boolean).map((linha) => {
+      const corte = linha.indexOf(": ");
+      if (corte === -1) return `<li>${destacar(linha, termos)}</li>`;
+      return `<li><strong>${destacar(linha.slice(0, corte + 1), termos)}</strong> ${destacar(linha.slice(corte + 2), termos)}</li>`;
+    });
+    return `<ul class="propriedades">${linhas.join("")}</ul>`;
+  }
+
   function renderFicha(termos = interpretar(estado.busca).termos) {
     const item = estado.vista.find((i) => i.id === estado.selecionado);
     if (!item) { $("ficha").innerHTML = '<p class="ficha-vazia">Escolha um item na lista para ver a ficha.</p>'; return; }
@@ -232,9 +242,9 @@
 
     const paragrafos = (t) => t.split(/\n+/).map((p) => `<p>${destacar(p, termos)}</p>`).join("");
     const secoes = [];
-    if (item.ataque) secoes.push(`<section class="secao"><h3>Ataque</h3><div class="ataque">${escapar(item.ataque)}</div></section>`);
+    if (item.ataque) secoes.push(`<section class="secao"><h3>Ataque e dano</h3><div class="ataque">${escapar(item.ataque)}</div></section>`);
     secoes.push(`<section class="secao"><h3>Descrição</h3>${item.descricao ? paragrafos(item.descricao) : '<p class="pendente">Descrição ainda não cadastrada.</p>'}</section>`);
-    if (item.propriedades) secoes.push(`<section class="secao"><h3>Propriedades</h3>${paragrafos(item.propriedades)}</section>`);
+    if (item.propriedades) secoes.push(`<section class="secao"><h3>Propriedades</h3>${propriedadesHtml(item.propriedades, termos)}</section>`);
 
     $("ficha").innerHTML = `
       <button type="button" class="voltar" data-acao="voltar">← Voltar para a lista</button>

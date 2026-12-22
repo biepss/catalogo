@@ -13,7 +13,8 @@ Os dados ficam no projeto Supabase **Catalogo**.
 
 A lista fica à esquerda e a ficha do item selecionado à direita (no celular, a ficha abre em tela cheia).
 A ficha usa as colunas opcionais de `itens`: `descricao`, `tags`, `peso_kg`, `fonte`, `ataque` e `propriedades`.
-Só aparece o que estiver preenchido.
+Só aparece o que estiver preenchido. Em `dados/catalogo.tsv`, `\n` separa as linhas de `ataque` e `propriedades`,
+e em `propriedades` o texto antes de `: ` vira rótulo em negrito.
 
 ## Reinos
 
