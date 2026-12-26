@@ -1,0 +1,1618 @@
+{
+ "novos": [
+  {
+   "id": "catalogo-pregos-rebites-e-pecas-metalicas-1-kg",
+   "nome": "Pregos, rebites e peças metálicas (1 kg)",
+   "categoria": "item geral",
+   "subtipo": "equipamento de aventura",
+   "peso": 1.0,
+   "preco": {
+    "valor": 1.8,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "equipamento de aventura"
+   ],
+   "descricao": "Pregos, rebites, grampos e pequenas chapas de metal para consertos em veículos, caixas e construções.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-lona-impermeavel",
+   "nome": "Lona impermeável",
+   "categoria": "item geral",
+   "subtipo": "equipamento de aventura",
+   "peso": 0,
+   "preco": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "equipamento de aventura"
+   ],
+   "descricao": "Pano grosso encerado que não deixa passar água, usado para cobrir cargas, carroças e acampamentos.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-barraca-coletiva",
+   "nome": "Barraca coletiva",
+   "categoria": "item geral",
+   "subtipo": "equipamento de aventura",
+   "peso": 0,
+   "preco": {
+    "valor": 25.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "equipamento de aventura"
+   ],
+   "descricao": "Barraca grande de lona, com espaço para cerca de seis pessoas dormirem.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-oleo-para-manutencao-litro",
+   "nome": "Óleo para manutenção (litro)",
+   "categoria": "item geral",
+   "subtipo": "equipamento de aventura",
+   "peso": 0,
+   "preco": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "equipamento de aventura"
+   ],
+   "descricao": "Óleo grosso para lubrificar eixos e dobradiças e proteger metal e couro da umidade.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-oleo-para-iluminacao-litro",
+   "nome": "Óleo para iluminação (litro)",
+   "categoria": "item geral",
+   "subtipo": "equipamento de aventura",
+   "peso": 0,
+   "preco": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "equipamento de aventura"
+   ],
+   "descricao": "Óleo de queima lenta para abastecer lampiões, vendido por litro.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-bandagens-rolo",
+   "nome": "Bandagens (rolo)",
+   "categoria": "consumivel",
+   "subtipo": "medicamento",
+   "peso": 0,
+   "preco": {
+    "valor": 0.2,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "medicamento"
+   ],
+   "descricao": "Rolo de tecido limpo para cobrir ferimentos e firmar curativos.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-ervas-medicinais-1-kg",
+   "nome": "Ervas medicinais (1 kg)",
+   "categoria": "consumivel",
+   "subtipo": "medicamento",
+   "peso": 1.0,
+   "preco": {
+    "valor": 4.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "medicamento"
+   ],
+   "descricao": "Folhas, raízes e flores secas usadas em chás, compressas e pomadas.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-materiais-de-alquimia-comuns-caixa",
+   "nome": "Materiais de alquimia comuns (caixa)",
+   "categoria": "consumivel",
+   "subtipo": "alquimia",
+   "peso": 0,
+   "preco": {
+    "valor": 30.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "alquimia"
+   ],
+   "descricao": "Caixa com frascos, sais, pós e reagentes simples para trabalhos de alquimia. Não contém catalisadores.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-farinha-de-trigo-10-kg",
+   "nome": "Farinha de trigo (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Farinha de trigo ensacada, para pães, massas e biscoitos.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-arroz-e-outros-cereais-10-kg",
+   "nome": "Arroz e outros cereais (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Grãos secos ensacados, como arroz, aveia e cevada.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-feijao-lentilha-e-grao-de-bico-10-kg",
+   "nome": "Feijão, lentilha e grão-de-bico (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Leguminosas secas, que duram meses se guardadas longe da umidade.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-carne-salgada-e-defumada-10-kg",
+   "nome": "Carne salgada e defumada (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 6.5,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Peças de carne conservadas em sal e fumaça para aguentar viagens longas.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-peixe-seco-10-kg",
+   "nome": "Peixe seco (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Peixe salgado e seco ao sol, leve e durável.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-queijos-curados-10-kg",
+   "nome": "Queijos curados (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 5.2,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Queijos de casca dura, maturados para durar sem refrigeração.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-biscoitos-de-viagem-10-kg",
+   "nome": "Biscoitos de viagem (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Biscoitos duros e secos, feitos para não estragar na estrada ou no mar.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-frutas-desidratadas-10-kg",
+   "nome": "Frutas desidratadas (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Frutas secas em pedaços, como maçã, uva e damasco.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-legumes-e-raizes-10-kg",
+   "nome": "Legumes e raízes (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Legumes e raízes de boa conservação, como batata, cenoura, nabo e cebola.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-sal-de-cozinha-10-kg",
+   "nome": "Sal de cozinha (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Sal comum para temperar e conservar alimentos. Não serve como catalisador.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-ervas-e-especiarias-culinarias-1-kg",
+   "nome": "Ervas e especiarias culinárias (1 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 1.0,
+   "preco": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Mistura de temperos secos, com maioria de ervas locais.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-mel-de-cozinha-10-kg",
+   "nome": "Mel de cozinha (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 10.0,
+   "preco": {
+    "valor": 6.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Mel comum para adoçar e conservar alimentos. Não serve como catalisador.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-oleo-culinario-10-litros",
+   "nome": "Óleo culinário (10 litros)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 0,
+   "preco": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Óleo comum para cozinhar e fritar.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-agua-potavel-120-litros",
+   "nome": "Água potável (120 litros)",
+   "categoria": "consumivel",
+   "subtipo": "suprimento em quantidade",
+   "peso": 120,
+   "preco": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Água limpa para beber e cozinhar. O barril não está incluído.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-recipientes-e-embalagens-15-kg",
+   "nome": "Recipientes e embalagens (15 kg)",
+   "categoria": "item geral",
+   "subtipo": "suprimento em quantidade",
+   "peso": 15.0,
+   "preco": {
+    "valor": 5.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "suprimento em quantidade"
+   ],
+   "descricao": "Sacos, jarros e outras embalagens para guardar e transportar mantimentos.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-arreios-comuns-conjunto",
+   "nome": "Arreios comuns (conjunto)",
+   "categoria": "item geral",
+   "subtipo": "equipamento de montaria",
+   "peso": 0,
+   "preco": {
+    "valor": 19.5,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "equipamento de montaria"
+   ],
+   "descricao": "Conjunto completo de correias de couro para prender um animal de tração a um veículo.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-ferradura",
+   "nome": "Ferradura",
+   "categoria": "item geral",
+   "subtipo": "equipamento de montaria",
+   "peso": 0,
+   "preco": {
+    "valor": 0.9,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "equipamento de montaria"
+   ],
+   "descricao": "Peça de ferro pregada ao casco para protegê-lo em estradas de pedra. Cada cavalo usa quatro.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-aveia-e-cevada-para-cavalos-10-kg",
+   "nome": "Aveia e cevada para cavalos (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "alimento para animais",
+   "peso": 10.0,
+   "preco": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "alimento para animais"
+   ],
+   "descricao": "Grãos ensacados para alimentar cavalos e outros animais de tração em dias de trabalho pesado.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-forragem-seca-10-kg",
+   "nome": "Forragem seca (10 kg)",
+   "categoria": "consumivel",
+   "subtipo": "alimento para animais",
+   "peso": 10.0,
+   "preco": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "consumivel",
+    "alimento para animais"
+   ],
+   "descricao": "Feno e capim secos em fardos, para alimentar os animais onde não há pasto.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "consumivel"
+   ]
+  },
+  {
+   "id": "catalogo-roda-reserva",
+   "nome": "Roda reserva",
+   "categoria": "item geral",
+   "subtipo": "peça de veículo",
+   "peso": 0,
+   "preco": {
+    "valor": 13.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "peça de veículo"
+   ],
+   "descricao": "Roda de madeira com aro de ferro, para trocar a de uma carroça ou carruagem quebrada na estrada.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  },
+  {
+   "id": "catalogo-eixo-de-madeira-reserva",
+   "nome": "Eixo de madeira reserva",
+   "categoria": "item geral",
+   "subtipo": "peça de veículo",
+   "peso": 0,
+   "preco": {
+    "valor": 8.0,
+    "moeda": "T$"
+   },
+   "sistema": "",
+   "fonte": "Catálogo de Malkharya",
+   "pagina": null,
+   "tags": [
+    "item geral",
+    "peça de veículo"
+   ],
+   "descricao": "Barra de madeira dura que liga as rodas de uma carroça. Levar um de reserva evita ficar parado no meio da viagem.",
+   "schemaVersion": 4,
+   "efeitos": [],
+   "consumable": {
+    "enabled": false,
+    "amountPerUse": 1,
+    "label": "Usar"
+   },
+   "defenses": {
+    "resistances": "",
+    "immunities": ""
+   },
+   "resources": [],
+   "categorias": [
+    "item geral"
+   ]
+  }
+ ],
+ "descricoes": {
+  "t20-clava": {
+   "nome": "Clava",
+   "de": "Um pedaço de madeira empunhado como arma, geralmente usado por bárbaros ou criaturas brutais — ou como arma improvisada, como Floretes Foices Água benta",
+   "para": "Um pedaço de madeira empunhado como arma, geralmente usado por bárbaros ou criaturas brutais."
+  },
+  "t20-besta-leve": {
+   "nome": "Besta leve",
+   "de": "Um arco montado sobre uma coronha de madeira com um gatilho, a besta leve é Cimitarras Adagas Alfanges uma arma que dispara virotes com grande potência. Recarregar uma besta leve é uma ação de movimento. Exige as duas mãos. Efeito: disparo",
+   "para": "Um arco montado sobre uma coronha de madeira com um gatilho, a besta leve dispara virotes com grande potência. Recarregar uma besta leve é uma ação de movimento. Exige as duas mãos. Efeito: disparo"
+  },
+  "t20-arco-curto": {
+   "nome": "Arco curto",
+   "de": "Uma arma antiga e comum, este arco é usado primariamente como ferramenta de caça, embora seja usado como arma de guerra por milícias, bandidos e exércitos menos equipados. Exige as duas mãos, mas pode ser usado montado. Espadas curtas Manoplas Espadas longas Espadas bastardas Katana",
+   "para": "Uma arma antiga e comum, este arco é usado primariamente como ferramenta de caça, embora seja usado como arma de guerra por milícias, bandidos e exércitos menos equipados. Exige as duas mãos, mas pode ser usado montado."
+  },
+  "t20-machado-de-batalha": {
+   "nome": "Machado de batalha",
+   "de": "Adaptado do machado de lenhador, este não é um instrumento para Marreta Martelo de guerra Manguais Maças Clavas corte de árvores, mas sim uma arma capaz de causar ferimentos terríveis.",
+   "para": "Adaptado do machado de lenhador, este não é um instrumento para corte de árvores, mas sim uma arma capaz de causar ferimentos terríveis."
+  },
+  "t20-katana": {
+   "nome": "Katana",
+   "de": "A espada tradicional do samurai tem lâmina levemente curva e apenas um gume. A katana é uma arma adaptável e ágil. É muito grande para ser empunhada com uma só mão sem treinamento Machado táurico Machados de batalha Machado anão especial; por isso, é uma arma exótica. Ela pode ser usada como uma arma marcial de duas mãos.",
+   "para": "A espada tradicional do samurai tem lâmina levemente curva e apenas um gume. A katana é uma arma adaptável e ágil. É muito grande para ser empunhada com uma só mão sem treinamento especial; por isso, é uma arma exótica. Ela pode ser usada como uma arma marcial de duas mãos."
+  },
+  "t20-corrente-de-espinhos": {
+   "nome": "Corrente de espinhos",
+   "de": "Esta arma pode ser usada para atacar inimigos a até 4,5m e pode se enroscar nas mãos, pernas ou armas de seus adversários. A corrente de espinhos é uma arma ágil, dupla e versátil, fornecendo +2 em testes para derrubar ou desarmar. Montantes Gadanhos Fogo alquímico Ácido",
+   "para": "Esta arma pode ser usada para atacar inimigos a até 4,5m e pode se enroscar nas mãos, pernas ou armas de seus adversários. A corrente de espinhos é uma arma ágil, dupla e versátil, fornecendo +2 em testes para derrubar ou desarmar."
+  },
+  "t20-rede": {
+   "nome": "Rede",
+   "de": "A rede tem pequenos dentes em sua trama e uma corda para controlar os inimigos presos. Se você acertar um ataque com a rede, não causa dano. Em vez disso, a vítima fica enredada (deslocamento reduzido à metade, não pode correr nem fazer investidas e sofre –2 em Defesa e testes de ataque). Enquanto você estiver segurando a corda, sempre que a vítima se mover você pode fazer um teste Azagaias Lanças de Força oposto contra ela como uma reação. Se você vencer, a vítima só pode se mover até o limite da corda (alcance curto). A vítima pode se soltar com uma ação completa e um teste de Acrobacia (CD 20). A rede tem 5 pontos de vida e, se rasgar, qualquer criatura enredada se solta automaticamente. A rede só pode ser usada contra criaturas no máximo uma categoria de tamanho maior que você.",
+   "para": "A rede tem pequenos dentes em sua trama e uma corda para controlar os inimigos presos. Se você acertar um ataque com a rede, não causa dano. Em vez disso, a vítima fica enredada (deslocamento reduzido à metade, não pode correr nem fazer investidas e sofre –2 em Defesa e testes de ataque). Enquanto você estiver segurando a corda, sempre que a vítima se mover você pode fazer um teste de Força oposto contra ela como uma reação. Se você vencer, a vítima só pode se mover até o limite da corda (alcance curto). A vítima pode se soltar com uma ação completa e um teste de Acrobacia (CD 20). A rede tem 5 pontos de vida e, se rasgar, qualquer criatura enredada se solta automaticamente. A rede só pode ser usada contra criaturas no máximo uma categoria de tamanho maior que você."
+  },
+  "t20-balas-20": {
+   "nome": "Balas (20)",
+   "de": "Fundas atiram pequenas balas esféricas de metal, que são vendidas em sacos de couro contendo 20 balas por 1 tibar de cobre. Recarregar uma funda com uma bala é uma ação de movimento. Saco com 20 balas de funda, pequenas pedras ou projéteis arredondados usados como munição para a funda.",
+   "para": "Bolsa com 20 pequenas esferas de chumbo e pólvora, usada em pistolas e mosquetes. Recarregar uma arma de fogo com balas exige uma ação padrão."
+  },
+  "t20-herois-agulha-de-ahlen": {
+   "nome": "Agulha de Ahlen",
+   "de": "Esta arma covarde só poderia ter sido inventada no Reino da Intriga. Consiste em uma adaga com ponta fina e lâmina oca, que pode armazenar uma dose de veneno de contato. Aplicar um veneno nesta arma segue as regras de venenos (Tormenta20, p. 161), mas o veneno permanece até você acertar um ataque (não acaba ao fim da cena) e a a CD para resistir a ele aumenta em +2.",
+   "para": "Esta arma covarde só poderia ter sido inventada no Reino da Intriga. Consiste em uma adaga com ponta fina e lâmina oca, que pode armazenar uma dose de veneno de contato. Aplicar um veneno nesta arma segue as regras normais de venenos, mas o veneno permanece até você acertar um ataque (não acaba ao fim da cena) e a CD para resistir a ele aumenta em +2."
+  },
+  "t20-herois-bastao-ludico": {
+   "nome": "Bastão lúdico",
+   "de": "A aristocracia de Deheon, Namalkah e outros reinos vem recentemente redescobrindo um esporte dos povos originais do continente, que consiste em arremessar e rebater bolas duras. Existem variações: em algumas modalidades, é preciso",
+   "para": "Bastão usado em jogos populares entre a aristocracia de Deheon, Namalkah e outros reinos, que consistem em arremessar e rebater bolas duras. Causa dano não letal. Quem é proficiente com armas marciais pode usá-lo para rebater objetos arremessados."
+  },
+  "t20-herois-besta-dupla": {
+   "nome": "Besta dupla",
+   "de": "Esta besta possui dois arcos sopenalidade, em vez disso ela fornece +2 nas rolagens brepostos, cada um capaz de armazenar um virote. Isso de dano com este arco enquanto você está montado. permite que você use o poder Disparo Rápido.",
+   "para": "Esta besta possui dois arcos sobrepostos, cada um capaz de armazenar um virote. Isso permite que você use o poder Disparo Rápido. Se já o possui, pode usá-lo sem penalidade nos testes de ataque. Recarregar uma besta dupla é uma ação completa."
+  },
+  "t20-herois-espada-canora": {
+   "nome": "Espada canora",
+   "de": "Esta arma possui frestas na que termina numa ponta muito fina, é feita apenas lâmina que produzem um som gracioso quando ela é para estocar, nunca cortar, e causa ferimentos graves. brandida. Conta como um instrumento musical para Contra uma criatura desprevenida ou que você esteja bardos.",
+   "para": "Esta arma possui frestas na lâmina que produzem um som gracioso quando ela é brandida. Conta como um instrumento musical para bardos. É uma arma ágil."
+  },
+  "t20-herois-kimbata": {
+   "nome": "Kimbata",
+   "de": "Esta faca em formato de meia-lua Furtividade no lugar de Luta para o teste de ataque. possui uma pequena argola na extremidade do cabo. Khopesh.",
+   "para": "Faca em formato de meia-lua com uma pequena argola na extremidade do cabo, que permite movimentos rápidos capazes de surpreender qualquer oponente. É muito pequena para ser usada efetivamente sem treinamento, por isso é uma arma exótica."
+  },
+  "t20-herois-malho": {
+   "nome": "Malho",
+   "de": "Uma ferramenta para uso em construções, este martelo possui uma cabeça de madeira Bestas de mão Garruchas Agulhas de Ahlen Cinquedeas Bestas duplas Sifão cáustico Lanças de justa dura e pesada, que o torna apropriado para enterrar estacas no chão. Não é tão eficiente quanto os martelos projetados para guerra, mas seu peso excessivo pode desequilibrar os oponentes. O malho é uma arma versátil, fornecendo +2 em testes para derrubar ou empurrar. Por ser feito basicamente de madeira, pode ser fabricado de madeira Tollon.",
+   "para": "Uma ferramenta para uso em construções, este martelo possui uma cabeça de madeira dura e pesada, que o torna apropriado para enterrar estacas no chão. Não é tão eficiente quanto os martelos projetados para guerra, mas seu peso excessivo pode desequilibrar os oponentes. O malho é uma arma versátil, fornecendo +2 em testes para derrubar ou empurrar. Por ser feito basicamente de madeira, pode ser fabricado de madeira Tollon."
+  },
+  "t20-herois-martelo-longo": {
+   "nome": "Martelo longo",
+   "de": "Uma haste de madeira com 2m de comprimento, esta arma possui uma ponta de metal afiada ao lado de uma cabeça densa e pesada. Combinando o alcance de uma alabarda com a contundência de um martelo, é uma arma alongada. Bestas de repetição Arcos montados Arcos de guerra Clava-grão Espadim",
+   "para": "Uma haste de madeira com 2m de comprimento, esta arma possui uma ponta de metal afiada ao lado de uma cabeça densa e pesada. Combinando o alcance de uma alabarda com a contundência de um martelo, é uma arma alongada."
+  },
+  "t20-herois-rapieira": {
+   "nome": "Rapieira",
+   "de": "A lâmina fina e alongada desta espada para ser usado sem treinamento especial, por isso é de um gume a torna mais precisa, mas exige treinamenuma arma exótica. Além disso, por seu peso, também to especial para ser manuseada de forma equilibrada. é uma arma desbalanceada.",
+   "para": "A lâmina fina e alongada desta espada de um gume a torna mais precisa, mas exige treinamento especial para ser manuseada de forma equilibrada. A rapieira é uma arma ágil."
+  },
+  "t20-herois-serrilheira": {
+   "nome": "Serrilheira",
+   "de": "Este facão possui gume serrilhado e várias rebarbas dispostas ao longo de sua lâmina. Sempre que acerta um ataque com um resultado que ultrapassa a Defesa do alvo por 5 ou mais, você deixa a vítima vulnerável por 1 rodada e sangrando. A aparência agressiva da serrilheira, mesmo para uma arma, impõe –2 em Diplomacia e Enganação, cumulativo com outros efeitos de itens. Rapieiras Marrões Boleadeiras Kimbatas Arcos de guerra Malhos Clava-grão Espadim Montante cinético Canhão portátil Arsenal dos Heróis 221 Sifão Cáustico. A origem deste estranho engenho é controversa.",
+   "para": "Este facão possui gume serrilhado e várias rebarbas dispostas ao longo de sua lâmina. Sempre que acerta um ataque com um resultado que ultrapassa a Defesa do alvo por 5 ou mais, você deixa a vítima vulnerável por 1 rodada e sangrando. A aparência agressiva da serrilheira, mesmo para uma arma, impõe –2 em Diplomacia e Enganação, cumulativo com outros efeitos de itens."
+  },
+  "t20-herois-tai-tai": {
+   "nome": "Tai-tai",
+   "de": "Pequena catapulta hynne presa ao antebraço que dispara projéteis.",
+   "para": "Pequena catapulta hynne presa ao antebraço, usada para disparar pedras polidas. Na falta de munição adequada, pode disparar pedras comuns. Você pode segurar objetos com a mão do braço ao qual o tai-tai está amarrado, mas não pode dispará-lo enquanto faz isso."
+  },
+  "t20-herois-virotes-pesados-20": {
+   "nome": "Virotes pesados (20)",
+   "de": "Estas munições são versões de ponta mais pesada e afiada das flechas ou virotes normais. Você sofre –2 em testes de ataque com estas flechas, mas ignora 5 pontos da RD dos alvos.",
+   "para": "Estas munições são versões de ponta mais pesada e afiada dos virotes normais. Você sofre –2 em testes de ataque com estes virotes, mas ignora 5 pontos da RD dos alvos."
+  },
+  "t20-herois-broquel": {
+   "nome": "Broquel",
+   "de": "Este escudo parece pequeno demais não é um traje apropriado para bailes, reuniões diplopara ter qualquer uso, protegendo apenas a mão e o máticas ou mesmo para andar na rua! O usuário pode pulso (o que impede o uso dessa mão). Contudo, ele ser barrado desses lugares ou o bônus da armadura não é como outros escudos: em vez de atuar como uma pode ser transformado em penalidade, a critério do barreira fixa entre o usuário e seus inimigos, ajuda mestre.",
+   "para": "Este escudo parece pequeno demais para ter qualquer uso, protegendo apenas a mão e o pulso (o que impede o uso dessa mão). Contudo, ele não é como outros escudos: em vez de atuar como uma barreira fixa entre o usuário e seus inimigos, ajuda a bloquear os ataques."
+  },
+  "t20-herois-escudo-de-vime": {
+   "nome": "Escudo de vime",
+   "de": "Este escudo é grande e desajeitado, mas extremamente leve devido a seu material. Parece não proteger muito, pois existem pequenas “falhas” entre as fibras de vime. À primeira vista, apenas um louco usaria este tipo de proteção — mas, justamente por ser leve, volumoso e com uma trama aberta, pode ser movido com facilidade para confundir os inimigos. Não é preso ao braço, mas precisa ser empunhado com as duas mãos, impedindo que você empunhe uma arma ou qualquer outro item (um parceiro capaz de empunhar escudos pode segurar Colete fora da lei Broquéis Cota de moedas Escudo de vime",
+   "para": "Este escudo é grande e desajeitado, mas extremamente leve devido a seu material. Parece não proteger muito, pois existem pequenas falhas entre as fibras de vime, mas, justamente por ser leve, volumoso e com uma trama aberta, pode ser movido com facilidade para confundir os inimigos. Não é preso ao braço: precisa ser empunhado com as duas mãos."
+  },
+  "t20-jda-corda": {
+   "nome": "Corda",
+   "de": "Um rolo com 10 metros de corda de cânhamo, o mesmo tipo usado em navios. Possui diversas utilidades: pode ajudar a descer um buraco ou muro (+5 em testes de Atletismo nessas situações), amarrar pessoas etc. Dar um nó firme ou especial (por exemplo, capaz de deslizar, se desfazer com um puxão etc.) exige um teste de Destreza (CD 15). Arrebentar a corda exige 2 pontos de dano de corte ou uma ação padrão e um teste de Força (CD 20). Ajuda em escaladas e descidas, podendo fornecer +5 em Atletismo em situações apropriadas; também pode ser usada para amarrar criaturas e objetos. Efeito: Espaços: 1",
+   "para": "Um rolo com 10 metros de corda de cânhamo, o mesmo tipo usado em navios. Possui diversas utilidades: pode ajudar a descer um buraco ou muro (+5 em testes de Atletismo nessas situações), amarrar pessoas etc. Dar um nó firme ou especial (por exemplo, capaz de deslizar, se desfazer com um puxão etc.) exige um teste de Destreza (CD 15). Arrebentar a corda exige 2 pontos de dano de corte ou uma ação padrão e um teste de Força (CD 20). Ajuda em escaladas e descidas, podendo fornecer +5 em Atletismo em situações apropriadas; também pode ser usada para amarrar criaturas e objetos. Em Astapor e Valkarya, é vendida por metro. Efeito: Espaços: 1"
+  },
+  "t20-herois-compasso-mistico": {
+   "nome": "Compasso místico",
+   "de": "Este compasso ostenta don, capaz de arruinar objetos metálicos. Para usá-lo, marcações geométricas combinadas com símbolos você deve gastar uma ação padrão e arremessá-lo em arcanos. Quando lança uma magia com efeito em área, um quadrado de 1,5m em alcance curto.",
+   "para": "Este compasso ostenta marcações geométricas combinadas com símbolos arcanos. Quando lança uma magia com efeito em área, você pode excluir um alvo da área afetada."
+  },
+  "t20-herois-mandala-onirica": {
+   "nome": "Mandala onírica",
+   "de": "Esta mandala é feita de passar em um teste de Ofício (artesão) contra CD 20. delicados fios metálicos entrelaçados. Quando ao menos um inimigo falha no teste de Vontade de Frasco Abissal.",
+   "para": "Esta mandala é feita de delicados fios metálicos entrelaçados. Quando ao menos um inimigo falha no teste de Vontade de uma de suas magias, você recebe 1 PM temporário (limitado pelo total de PM gasto na magia)."
+  },
+  "t20-ameacas-de-arton-tomo-de-guerra": {
+   "nome": "Tomo de guerra",
+   "de": "Quando lança uma magia de evocação, você recebe +1 PM para gastar em aprimoramentos. Tomo do Rancor. Suas magias recebem o seguinte aprimoramento:",
+   "para": "Quando lança uma magia de evocação, você recebe +1 PM para gastar em aprimoramentos."
+  },
+  "t20-herois-varinha-armamentista": {
+   "nome": "Varinha armamentista",
+   "de": "Feita de metal alcance curto. Todas as criaturas a até 3m desse ou marfim, esta varinha canaliza seu poder pessoal ponto sofrem 6d6 pontos de dano de fogo e ficam para a energia da magia. Aumenta o bônus de dano em chamas (Reflexos CD Des reduz à metade e evita fornecido pelo poder Arcano de Batalha em +2.",
+   "para": "Feita de metal ou marfim, esta varinha canaliza seu poder pessoal para a energia da magia. Aumenta o bônus de dano fornecido pelo poder Arcano de Batalha em +2."
+  },
+  "catalogo-favo-de-mel": {
+   "nome": "Favo de mel",
+   "de": "",
+   "para": "Um favo doce e saboroso. Quando lança uma magia divina, você pode remover uma condição de cansaço de uma das criaturas afetadas por ela. Você pode empunhar vários favos na mesma mão e usá-los na mesma magia para afetar criaturas diferentes."
+  },
+  "catalogo-fitilho-consagrado": {
+   "nome": "Fitilho consagrado",
+   "de": "",
+   "para": "Pequena fita amarrada ao pulso (não precisa ser empunhada nem conta como item vestido). Quando lança uma magia divina, você pode gastar o fitilho para receber +1 PM para gastar em um aprimoramento."
+  },
+  "catalogo-flor-de-orlyn": {
+   "nome": "Flor de orlyn",
+   "de": "",
+   "para": "Quando aplicada a uma magia de cura que afeta uma criatura, esta flor dourada faz com que uma segunda criatura no alcance da magia recupere PV iguais à metade do efeito."
+  },
+  "catalogo-frasco-de-luz": {
+   "nome": "Frasco de luz",
+   "de": "",
+   "para": "Pequeno frasco cristalino com uma gota de líquido luminoso. Fornece +2 na CD de magias de luz."
+  },
+  "catalogo-lantejoula": {
+   "nome": "Lantejoula",
+   "de": "",
+   "para": "Pequeno pedaço de material reflexivo, consumido como parte da magia. Diminui em –1 PM o custo de magias de ilusão."
+  },
+  "t20-herois-noz-saltadora": {
+   "nome": "Noz saltadora",
+   "de": "Uma semente encantada com Comutador. Uma bobina de metal místico, uma fagulha de magia de teletransporte. Após lançar capaz de captar e potencializar a energia do ambiente.",
+   "para": "Uma semente encantada com uma fagulha de magia de teletransporte. Após lançar a magia, você pode se teletransportar para qualquer espaço desocupado em 4,5m."
+  },
+  "catalogo-pena-de-anjo": {
+   "nome": "Pena de anjo",
+   "de": "",
+   "para": "Presente sagrado, concedido aos mais devotados ou comprado nos templos das principais religiões. Os alvos de uma magia divina lançada com uma pena de anjo recuperam 1d8 PV, além dos efeitos da magia."
+  },
+  "catalogo-pedra-de-sombras": {
+   "nome": "Pedra de sombras",
+   "de": "",
+   "para": "Fragmento de escuridão sólida que reduz em –1 PM o custo de magias de trevas."
+  },
+  "t20-herois-presa-de-hyninn": {
+   "nome": "Presa de Hunnin",
+   "de": "Extraída dos temíveis tigres-de-Hyninn, esta presa concede uma parte da capacidade ilusória dessas criaturas. Você recebe 25% de chance de ignorar ataques e efeitos (incluindo de área) por 1 rodada. Venenos Bolor Hemorrágico. Esta pasta marrom reduz a capacidade de cicatrização. Contato, vítima fica sangrando e a CD para remover essa condição aumenta em +5 (fica sangrando).",
+   "para": "Extraída dos temíveis tigres-de-Hyninn, esta presa concede uma parte da capacidade ilusória dessas criaturas. Você recebe 25% de chance de ignorar ataques e efeitos (incluindo de área) por 1 rodada."
+  },
+  "catalogo-vela-eclesiastica": {
+   "nome": "Vela eclesiástica",
+   "de": "",
+   "para": "Vela sagrada que serve de foco para preces. Usada em uma magia divina com duração sustentada, permite que ela não conte no limite de magias sustentadas ao mesmo tempo. É consumida aos poucos e deve ser empunhada por toda a duração. Você só pode ter uma magia sustentada adicional dessa forma por vez."
+  },
+  "t20-herois-gas-moroso": {
+   "nome": "Gás moroso",
+   "de": "Este gás azulado inibe as reações, reduzindo as capacidades de defesa. Inalação, vítima fica Espera para Melhorias. Este aparato funciona vulnerável (vulnerável por 1 rodada).",
+   "para": "Este gás azulado inibe as reações, reduzindo as capacidades de defesa. Inalação, vítima fica vulnerável (vulnerável por 1 rodada)."
+  },
+  "t20-herois-seiva-necrotica": {
+   "nome": "Seiva necrótica",
+   "de": "Preparada a partir da seiva de plantas impregnadas de energia negativa, esta substância causa ferimentos que não cicatrizam naturalmente. Ferimento, perde 2d6 PV por rodada durante 3 rodadas (perde 2d6 PV). Pontos de vida perdidos por seiva necrótica só podem ser recuperados com efeitos mágicos de luz. Aparatos Aparatos são itens utilizados por inventores para modificar o funcionamento de suas engenhocas. Um aparato é acoplado a uma engenhoca e, enquanto estiver acoplado, não ocupa espaços. Cada engenhoca pode ter até dois aparatos diferentes.",
+   "para": "Preparada a partir da seiva de plantas impregnadas de energia negativa, esta substância causa ferimentos que não cicatrizam naturalmente. Ferimento, perde 2d6 PV por rodada durante 3 rodadas (perde 2d6 PV). Pontos de vida perdidos por seiva necrótica só podem ser recuperados com efeitos mágicos de luz."
+  },
+  "t20-acido": {
+   "nome": "Ácido",
+   "de": "Frasco com ácido alquímico corrosivo. É usado contra uma criatura em alcance curto. Efeito: Ação padrão; alvo em alcance curto sofre 2d4 de dano de ácido. Reflexos CD Des reduz à metade. CD 15.",
+   "para": "Frasco com ácido alquímico corrosivo, atirado contra uma criatura. Efeito: Ação padrão; alvo em alcance curto sofre 2d4 de dano de ácido. Reflexos CD Des reduz à metade. CD 15."
+  },
+  "catalogo-granada-redentora": {
+   "nome": "Granada redentora",
+   "de": "",
+   "para": "Dispositivo com uma carga de preparado curativo santificado. Arremessada, cura as criaturas próximas ao ponto em que cai."
+  },
+  "catalogo-lucidilico": {
+   "nome": "Lucidílico",
+   "de": "",
+   "para": "Líquido atribuído a devotos de Nimb, que parece ser formado por cores e texturas variadas, frequentemente em movimento."
+  },
+  "catalogo-saliva-acida": {
+   "nome": "Saliva Ácida",
+   "de": "",
+   "para": "Líquido viscoso e esverdeado que só pode ser obtido do cadáver de um jhumariel; não pode ser fabricado normalmente. Uma dose cobre uma arma corpo a corpo ou 20 munições."
+  },
+  "catalogo-santa-granada-de-mao": {
+   "nome": "Santa granada de mão",
+   "de": "",
+   "para": "Unindo fé e ciência, este controverso equipamento é a melhor escolha contra hordas de mortos-vivos e abissais."
+  },
+  "t20-herois-visco-persistente": {
+   "nome": "Visco persistente",
+   "de": "O líquido leitoso contido Estalinho Gury. Este preparado, desenvolvido neste frasco se transforma em uma gosma corrosiva pelo famoso alquimista Jozhen Gury, gera uma onda instantaneamente em contato com o ar. Para usá-lo, de choque e um estouro muito alto (o tal “estalinho”) você gasta uma ação padrão e escolhe uma criatura quando detonado.",
+   "para": "O líquido leitoso contido neste frasco se transforma em uma gosma corrosiva instantaneamente em contato com o ar, ferindo e prendendo o alvo."
+  },
+  "t20-granada-de-bola-de-fogo": {
+   "nome": "Granada de Bola de Fogo",
+   "de": "Item mágico consumível contendo o efeito de Granada de Bola de Fogo. Efeito: Ação padrão para arremessar em alcance curto; gera Bola de Fogo no ponto escolhido.",
+   "para": "Granada mágica que, arremessada, libera o efeito da magia Bola de Fogo. Efeito: Ação padrão para arremessar em alcance curto; gera Bola de Fogo no ponto escolhido."
+  },
+  "t20-granada-de-nevoa": {
+   "nome": "Granada de Névoa",
+   "de": "Item mágico consumível contendo o efeito de Granada de Névoa. Efeito: Ação padrão para arremessar em alcance curto; gera Névoa no ponto escolhido.",
+   "para": "Granada mágica que, arremessada, libera o efeito da magia Névoa. Efeito: Ação padrão para arremessar em alcance curto; gera Névoa no ponto escolhido."
+  },
+  "t20-granada-de-area-escorregadia": {
+   "nome": "Granada de Área Escorregadia",
+   "de": "Item mágico consumível contendo o efeito de Granada de Área Escorregadia. Efeito: Ação padrão para arremessar em alcance curto; gera Área Escorregadia no ponto escolhido.",
+   "para": "Granada mágica que, arremessada, libera o efeito da magia Área Escorregadia. Efeito: Ação padrão para arremessar em alcance curto; gera Área Escorregadia no ponto escolhido."
+  },
+  "t20-pocao-de-alterar-tamanho": {
+   "nome": "Poção de Alterar Tamanho",
+   "de": "Item mágico consumível contendo o efeito de Poção de Alterar Tamanho. Efeito: Ação padrão para beber; gera o efeito de Alterar Tamanho.",
+   "para": "Poção mágica que contém o efeito da magia Alterar Tamanho. Efeito: Ação padrão para beber; gera o efeito de Alterar Tamanho."
+  },
+  "t20-pocao-de-aparencia-perfeita": {
+   "nome": "Poção de Aparência Perfeita",
+   "de": "Item mágico consumível contendo o efeito de Poção de Aparência Perfeita. Efeito: Ação padrão para beber; gera o efeito de Aparência Perfeita.",
+   "para": "Poção mágica que concede o efeito da magia Aparência Perfeita a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Aparência Perfeita."
+  },
+  "t20-pocao-de-camuflagem-ilusoria": {
+   "nome": "Poção de Camuflagem Ilusória",
+   "de": "Item mágico consumível contendo o efeito de Poção de Camuflagem Ilusória. Efeito: Ação padrão para beber; gera o efeito de Camuflagem Ilusória.",
+   "para": "Poção mágica que concede o efeito da magia Camuflagem Ilusória a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Camuflagem Ilusória."
+  },
+  "t20-pocao-de-compreensao": {
+   "nome": "Poção de Compreensão",
+   "de": "Item mágico consumível contendo o efeito de Poção de Compreensão. Efeito: Ação padrão para beber; gera o efeito de Compreensão.",
+   "para": "Poção mágica que concede o efeito da magia Compreensão a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Compreensão."
+  },
+  "t20-pocao-de-concentracao-de-combate-duracao-cena": {
+   "nome": "Poção de Concentração de Combate (duração cena)",
+   "de": "Item mágico consumível contendo o efeito de Poção de Concentração de Combate. Efeito: Ação padrão para beber; gera Concentração de Combate com aprimoramento para duração de cena.",
+   "para": "Poção mágica que concede o efeito da magia Concentração de Combate a quem a bebe. Efeito: Ação padrão para beber; gera Concentração de Combate com aprimoramento para duração de cena."
+  },
+  "t20-pocao-de-curar-ferimentos-2d8-2-pv": {
+   "nome": "Poção de Curar Ferimentos (2d8+2 PV)",
+   "de": "Item mágico consumível contendo o efeito de Poção de Curar Ferimentos. Efeito: Ação padrão para beber; recupera 2d8+2 PV.",
+   "para": "Poção mágica que concede o efeito da magia Curar Ferimentos a quem a bebe. Efeito: Ação padrão para beber; recupera 2d8+2 PV."
+  },
+  "t20-pocao-de-disfarce-ilusorio": {
+   "nome": "Poção de Disfarce Ilusório",
+   "de": "Item mágico consumível contendo o efeito de Poção de Disfarce Ilusório. Efeito: Ação padrão para beber; gera o efeito de Disfarce Ilusório.",
+   "para": "Poção mágica que concede o efeito da magia Disfarce Ilusório a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Disfarce Ilusório."
+  },
+  "t20-pocao-de-enfeiticar": {
+   "nome": "Poção de Enfeitiçar",
+   "de": "Item mágico consumível contendo o efeito de Poção de Enfeitiçar. Efeito: Ação padrão para beber; o alvo fica enfeitiçado pela primeira criatura que enxergar.",
+   "para": "Poção mágica que concede o efeito da magia Enfeitiçar a quem a bebe. Efeito: Ação padrão para beber; o alvo fica enfeitiçado pela primeira criatura que enxergar."
+  },
+  "t20-pocao-de-escudo-da-fe-duracao-cena": {
+   "nome": "Poção de Escudo da Fé (duração cena)",
+   "de": "Item mágico consumível contendo o efeito de Poção de Escudo da Fé. Efeito: Ação padrão para beber; gera Escudo da Fé com aprimoramento para duração de cena.",
+   "para": "Poção mágica que concede o efeito da magia Escudo da Fé a quem a bebe. Efeito: Ação padrão para beber; gera Escudo da Fé com aprimoramento para duração de cena."
+  },
+  "t20-pocao-de-fisico-divino": {
+   "nome": "Poção de Físico Divino",
+   "de": "Item mágico consumível contendo o efeito de Poção de Físico Divino. Efeito: Ação padrão para beber; gera o efeito de Físico Divino.",
+   "para": "Poção mágica que concede o efeito da magia Físico Divino a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Físico Divino."
+  },
+  "t20-pocao-de-mente-divina": {
+   "nome": "Poção de Mente Divina",
+   "de": "Item mágico consumível contendo o efeito de Poção de Mente Divina. Efeito: Ação padrão para beber; gera o efeito de Mente Divina.",
+   "para": "Poção mágica que concede o efeito da magia Mente Divina a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Mente Divina."
+  },
+  "t20-pocao-de-metamorfose": {
+   "nome": "Poção de Metamorfose",
+   "de": "Item mágico consumível contendo o efeito de Poção de Metamorfose. Efeito: Ação padrão para beber; gera o efeito de Metamorfose.",
+   "para": "Poção mágica que concede o efeito da magia Metamorfose a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Metamorfose."
+  },
+  "t20-pocao-de-primor-atletico": {
+   "nome": "Poção de Primor Atlético",
+   "de": "Item mágico consumível contendo o efeito de Poção de Primor Atlético. Efeito: Ação padrão para beber; gera o efeito de Primor Atlético.",
+   "para": "Poção mágica que concede o efeito da magia Primor Atlético a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Primor Atlético."
+  },
+  "t20-pocao-de-protecao-divina": {
+   "nome": "Poção de Proteção Divina",
+   "de": "Item mágico consumível contendo o efeito de Poção de Proteção Divina. Efeito: Ação padrão para beber; gera o efeito de Proteção Divina.",
+   "para": "Poção mágica que concede o efeito da magia Proteção Divina a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Proteção Divina."
+  },
+  "t20-pocao-de-purificacao": {
+   "nome": "Poção de Purificação",
+   "de": "Item mágico consumível contendo o efeito de Poção de Purificação. Efeito: Ação padrão para beber; gera o efeito de Purificação.",
+   "para": "Poção mágica que concede o efeito da magia Purificação a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Purificação."
+  },
+  "t20-pocao-de-resistencia-a-energia": {
+   "nome": "Poção de Resistência a Energia",
+   "de": "Item mágico consumível contendo o efeito de Poção de Resistência a Energia. Efeito: Ação padrão para beber; gera o efeito de Resistência a Energia.",
+   "para": "Poção mágica que concede o efeito da magia Resistência a Energia a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Resistência a Energia."
+  },
+  "t20-pocao-de-sono": {
+   "nome": "Poção de Sono",
+   "de": "Item mágico consumível contendo o efeito de Poção de Sono. Efeito: Ação padrão para beber; gera o efeito de Sono.",
+   "para": "Poção mágica que concede o efeito da magia Sono a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Sono."
+  },
+  "t20-pocao-de-suporte-ambiental": {
+   "nome": "Poção de Suporte Ambiental",
+   "de": "Item mágico consumível contendo o efeito de Poção de Suporte Ambiental. Efeito: Ação padrão para beber; gera o efeito de Suporte Ambiental.",
+   "para": "Poção mágica que concede o efeito da magia Suporte Ambiental a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Suporte Ambiental."
+  },
+  "t20-pocao-de-velocidade": {
+   "nome": "Poção de Velocidade",
+   "de": "Item mágico consumível contendo o efeito de Poção de Velocidade. Efeito: Ação padrão para beber; gera o efeito de Velocidade.",
+   "para": "Poção mágica que concede o efeito da magia Velocidade a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Velocidade."
+  },
+  "t20-pocao-de-visao-mistica": {
+   "nome": "Poção de Visão Mística",
+   "de": "Item mágico consumível contendo o efeito de Poção de Visão Mística. Efeito: Ação padrão para beber; gera o efeito de Visão Mística.",
+   "para": "Poção mágica que concede o efeito da magia Visão Mística a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Visão Mística."
+  },
+  "t20-pocao-de-vitalidade-fantasma": {
+   "nome": "Poção de Vitalidade Fantasma",
+   "de": "Item mágico consumível contendo o efeito de Poção de Vitalidade Fantasma. Efeito: Ação padrão para beber; gera o efeito de Vitalidade Fantasma.",
+   "para": "Poção mágica que concede o efeito da magia Vitalidade Fantasma a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Vitalidade Fantasma."
+  },
+  "t20-pocao-de-voz-divina": {
+   "nome": "Poção de Voz Divina",
+   "de": "Item mágico consumível contendo o efeito de Poção de Voz Divina. Efeito: Ação padrão para beber; gera o efeito de Voz Divina.",
+   "para": "Poção mágica que concede o efeito da magia Voz Divina a quem a bebe. Efeito: Ação padrão para beber; gera o efeito de Voz Divina."
+  },
+  "t20-oleo-de-abencoar-alimentos": {
+   "nome": "Óleo de Abençoar Alimentos",
+   "de": "Item mágico consumível contendo o efeito de Óleo de Abençoar Alimentos. Efeito: Ação padrão para aplicar; gera o efeito de Abençoar Alimentos no objeto afetado.",
+   "para": "Óleo mágico que concede o efeito da magia Abençoar Alimentos ao objeto em que é aplicado. Efeito: Ação padrão para aplicar; gera o efeito de Abençoar Alimentos no objeto afetado."
+  },
+  "t20-oleo-de-arma-magica": {
+   "nome": "Óleo de Arma Mágica",
+   "de": "Item mágico consumível contendo o efeito de Óleo de Arma Mágica. Efeito: Ação padrão para aplicar em uma arma; gera o efeito de Arma Mágica.",
+   "para": "Óleo mágico que concede o efeito da magia Arma Mágica ao objeto em que é aplicado. Efeito: Ação padrão para aplicar em uma arma; gera o efeito de Arma Mágica."
+  },
+  "t20-oleo-de-armamento-da-natureza": {
+   "nome": "Óleo de Armamento da Natureza",
+   "de": "Item mágico consumível contendo o efeito de Óleo de Armamento da Natureza. Efeito: Ação padrão para aplicar; gera o efeito de Armamento da Natureza.",
+   "para": "Óleo mágico que concede o efeito da magia Armamento da Natureza ao objeto em que é aplicado. Efeito: Ação padrão para aplicar; gera o efeito de Armamento da Natureza."
+  },
+  "t20-oleo-de-escuridao": {
+   "nome": "Óleo de Escuridão",
+   "de": "Item mágico consumível contendo o efeito de Óleo de Escuridão. Efeito: Ação padrão para aplicar; gera o efeito de Escuridão.",
+   "para": "Óleo mágico que concede o efeito da magia Escuridão ao objeto em que é aplicado. Efeito: Ação padrão para aplicar; gera o efeito de Escuridão."
+  },
+  "t20-oleo-de-luz": {
+   "nome": "Óleo de Luz",
+   "de": "Item mágico consumível contendo o efeito de Óleo de Luz. Efeito: Ação padrão para aplicar; gera o efeito de Luz.",
+   "para": "Óleo mágico que concede o efeito da magia Luz ao objeto em que é aplicado. Efeito: Ação padrão para aplicar; gera o efeito de Luz."
+  },
+  "t20-oleo-de-tranca-arcana": {
+   "nome": "Óleo de Tranca Arcana",
+   "de": "Item mágico consumível contendo o efeito de Óleo de Tranca Arcana. Efeito: Ação padrão para aplicar; gera o efeito de Tranca Arcana.",
+   "para": "Óleo mágico que concede o efeito da magia Tranca Arcana ao objeto em que é aplicado. Efeito: Ação padrão para aplicar; gera o efeito de Tranca Arcana."
+  },
+  "t20-oleo-de-vestimenta-da-fe": {
+   "nome": "Óleo de Vestimenta da Fé",
+   "de": "Item mágico consumível contendo o efeito de Óleo de Vestimenta da Fé. Efeito: Ação padrão para aplicar; gera o efeito de Vestimenta da Fé.",
+   "para": "Óleo mágico que concede o efeito da magia Vestimenta da Fé ao objeto em que é aplicado. Efeito: Ação padrão para aplicar; gera o efeito de Vestimenta da Fé."
+  }
+ },
+ "economias": {
+  "Astapor": {
+   "catalogo-pregos-rebites-e-pecas-metalicas-1-kg": {
+    "valor": 1.8,
+    "moeda": "T$"
+   },
+   "catalogo-lona-impermeavel": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "catalogo-barraca-coletiva": {
+    "valor": 25.0,
+    "moeda": "T$"
+   },
+   "catalogo-oleo-para-manutencao-litro": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "catalogo-oleo-para-iluminacao-litro": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "catalogo-bandagens-rolo": {
+    "valor": 0.2,
+    "moeda": "T$"
+   },
+   "catalogo-ervas-medicinais-1-kg": {
+    "valor": 4.0,
+    "moeda": "T$"
+   },
+   "catalogo-materiais-de-alquimia-comuns-caixa": {
+    "valor": 30.0,
+    "moeda": "T$"
+   },
+   "catalogo-farinha-de-trigo-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-arroz-e-outros-cereais-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-feijao-lentilha-e-grao-de-bico-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-carne-salgada-e-defumada-10-kg": {
+    "valor": 6.5,
+    "moeda": "T$"
+   },
+   "catalogo-peixe-seco-10-kg": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "catalogo-queijos-curados-10-kg": {
+    "valor": 5.2,
+    "moeda": "T$"
+   },
+   "catalogo-biscoitos-de-viagem-10-kg": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "catalogo-frutas-desidratadas-10-kg": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "catalogo-legumes-e-raizes-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-sal-de-cozinha-10-kg": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "catalogo-ervas-e-especiarias-culinarias-1-kg": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "catalogo-mel-de-cozinha-10-kg": {
+    "valor": 6.0,
+    "moeda": "T$"
+   },
+   "catalogo-oleo-culinario-10-litros": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "catalogo-agua-potavel-120-litros": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-recipientes-e-embalagens-15-kg": {
+    "valor": 5.0,
+    "moeda": "T$"
+   },
+   "catalogo-arreios-comuns-conjunto": {
+    "valor": 19.5,
+    "moeda": "T$"
+   },
+   "catalogo-ferradura": {
+    "valor": 0.9,
+    "moeda": "T$"
+   },
+   "catalogo-aveia-e-cevada-para-cavalos-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-forragem-seca-10-kg": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "catalogo-roda-reserva": {
+    "valor": 13.0,
+    "moeda": "T$"
+   },
+   "catalogo-eixo-de-madeira-reserva": {
+    "valor": 8.0,
+    "moeda": "T$"
+   },
+   "dd-2024-servico-trabalhador-qualificado-por-dia": {
+    "valor": 2.1,
+    "moeda": "T$"
+   }
+  },
+  "Valkarya": {
+   "catalogo-pregos-rebites-e-pecas-metalicas-1-kg": {
+    "valor": 1.2,
+    "moeda": "T$"
+   },
+   "catalogo-lona-impermeavel": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "catalogo-barraca-coletiva": {
+    "valor": 25.0,
+    "moeda": "T$"
+   },
+   "catalogo-oleo-para-manutencao-litro": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "catalogo-oleo-para-iluminacao-litro": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "catalogo-bandagens-rolo": {
+    "valor": 0.2,
+    "moeda": "T$"
+   },
+   "catalogo-ervas-medicinais-1-kg": {
+    "valor": 4.0,
+    "moeda": "T$"
+   },
+   "catalogo-materiais-de-alquimia-comuns-caixa": {
+    "valor": 30.0,
+    "moeda": "T$"
+   },
+   "catalogo-farinha-de-trigo-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-arroz-e-outros-cereais-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-feijao-lentilha-e-grao-de-bico-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-carne-salgada-e-defumada-10-kg": {
+    "valor": 5.0,
+    "moeda": "T$"
+   },
+   "catalogo-peixe-seco-10-kg": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "catalogo-queijos-curados-10-kg": {
+    "valor": 4.0,
+    "moeda": "T$"
+   },
+   "catalogo-biscoitos-de-viagem-10-kg": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "catalogo-frutas-desidratadas-10-kg": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "catalogo-legumes-e-raizes-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-sal-de-cozinha-10-kg": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "catalogo-ervas-e-especiarias-culinarias-1-kg": {
+    "valor": 2.0,
+    "moeda": "T$"
+   },
+   "catalogo-mel-de-cozinha-10-kg": {
+    "valor": 6.0,
+    "moeda": "T$"
+   },
+   "catalogo-oleo-culinario-10-litros": {
+    "valor": 3.0,
+    "moeda": "T$"
+   },
+   "catalogo-agua-potavel-120-litros": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-recipientes-e-embalagens-15-kg": {
+    "valor": 5.0,
+    "moeda": "T$"
+   },
+   "catalogo-arreios-comuns-conjunto": {
+    "valor": 15.0,
+    "moeda": "T$"
+   },
+   "catalogo-ferradura": {
+    "valor": 0.6,
+    "moeda": "T$"
+   },
+   "catalogo-aveia-e-cevada-para-cavalos-10-kg": {
+    "valor": 1.0,
+    "moeda": "T$"
+   },
+   "catalogo-forragem-seca-10-kg": {
+    "valor": 0.5,
+    "moeda": "T$"
+   },
+   "catalogo-roda-reserva": {
+    "valor": 10.0,
+    "moeda": "T$"
+   },
+   "catalogo-eixo-de-madeira-reserva": {
+    "valor": 8.0,
+    "moeda": "T$"
+   },
+   "dd-2024-servico-trabalhador-qualificado-por-dia": {
+    "valor": 1.6,
+    "moeda": "T$"
+   }
+  }
+ }
+}
