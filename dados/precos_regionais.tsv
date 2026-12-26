@@ -59,6 +59,7 @@ Astapor	Serviços	Mercenário: parceiro veterano (por cena)	disponivel	20	sim	M�
 Astapor	Serviços	Trabalhador braçal (diária)	disponivel	0,9	sim	Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.
 Astapor	Serviços	Trabalhador qualificado (diária)	disponivel	2,1	sim	Mão de obra e estradas: +30% (palpite). Sequestros e medo de trabalhar.
 Astapor	Veículos	Veleiro	esgotado			Barcos e navios estão bloqueados para venda até a demanda do governo ser suprida.
+Astapor	Animais e acessórios	Arreios comuns	disponivel	19,5	sim	Derivado de gado: +30%.
 Valkarya	Equipamentos de aventura	Arpéu	disponivel	5	sim	Sem o adicional de escassez de metal civil, que só vale em Astapor.
 Valkarya	Equipamentos de aventura	Estrepes (bolsa para 3m)	disponivel	5	sim	Sem o adicional de escassez de metal civil, que só vale em Astapor.
 Valkarya	Equipamentos de aventura	Lampião	disponivel	7,5	sim	Sem o adicional de escassez de metal civil, que só vale em Astapor.
@@ -186,3 +187,6 @@ Valkarya	Armas e munições	Tetsubo	disponivel	40	sim	Sem o subsídio de armas, 
 Valkarya	Armas e munições	Traque	disponivel	75	sim	Sem o subsídio de armas, que só vale em Astapor: preço de mercado de referência (T$ 75), porque o subsídio dessa arma é muito maior que o normal.
 Valkarya	Armas e munições	Virotes pesados (20)	disponivel	30	sim	Sem o subsídio de armas, que só vale em Astapor: o dobro do preço subsidiado.
 Valkarya	Armas e munições	Zarabatana	disponivel	10	sim	Sem o subsídio de armas, que só vale em Astapor: o dobro do preço subsidiado.
+Valkarya	Veículos	Roda reserva	disponivel	10	sim	Sem o adicional de escassez de metal civil, que só vale em Astapor.
+Valkarya	Animais e acessórios	Ferradura	disponivel	0,6	sim	Sem o adicional de escassez de metal civil, que só vale em Astapor.
+Valkarya	Equipamentos de aventura	Pregos, rebites e peças metálicas	disponivel	1,2	sim	Sem o adicional de escassez de metal civil, que só vale em Astapor.
